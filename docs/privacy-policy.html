@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Study Companion</title>
+<style>
+  body { max-width: 46rem; margin: 2rem auto; padding: 0 1rem;
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+         color: #1c1b1f; }
+  h1 { font-size: 1.7rem; border-bottom: 1px solid #ddd; padding-bottom: .4rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  li { margin: .25rem 0; }
+  code { background: #f2f2f2; padding: 0 .25rem; border-radius: 4px; }
+  a { color: #0b57d0; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #121212; color: #e6e1e5; }
+    code { background: #2a2a2a; }
+    a { color: #9ecaff; }
+    h1 { border-color: #333; }
+  }
+</style>
+</head>
+<body>
+<h1>Privacy Policy – Study Companion</h1>
+<p><strong>Last updated: 2026-12-16</strong></p>
+<p>Study Companion is a study app for competitive-exam preparation (NEET and JEE), published for Android, iOS and the web, with desktop builds available as local previews. It is <strong>local-first</strong>: your study data stays on your device and is not sent to us.</p>
+<h2>1. Summary</h2>
+<ul>
+  <li>No account, sign-in, server or cloud sync.</li>
+  <li>Your study data is stored on your device. Your phone's own backup (iCloud on iOS) may copy it - Android's platform backup is disabled for this app, and the app never uploads it.</li>
+  <li>Android builds show ads from Google AdMob and may offer an optional one-time purchase through Google Play Billing. Those Google services process limited data as described in sections 7 and 8. The current web build has neither.</li>
+  <li>On iOS, no ads are shown and no purchases are offered.</li>
+  <li>The app itself has no analytics or crash-reporting SDK; AdMob is the only third-party advertising SDK, and it runs only where ads are enabled.</li>
+  <li>In phone and desktop builds you can export and import your own backup at any time (the web build has no backup yet), and uninstalling the app removes your data.</li>
+</ul>
+<h2>2. What is stored on your device</h2>
+<p>The app stores the following in its private application storage (a local SQLite database plus files for images):</p>
+<ul>
+  <li><strong>Mistake cards</strong> – front/back text, card type (mistake, formula or custom), an optional cause code, tags, an optional mistake image, and spaced- repetition scheduling state (stability, difficulty, due date).</li>
+  <li><strong>Review history</strong> – one row per review you grade, including the grade and the scheduling state after it.</li>
+  <li><strong>Syllabus progress</strong> – chapter/subject ids and the stage you reached.</li>
+  <li><strong>Attempts</strong> – imported paper/CBT attempts, quick-log tallies, scores and per-question results.</li>
+  <li><strong>Settings</strong> – preferences such as your desired retention target.</li>
+  <li><strong>Entitlement record</strong> – first install date, v1.0 cohort flag and whether the optional one-time unlock is owned. The unlock SKU exists in Android builds, but premium extras are not shipped in v1.0 (the purchase is a thank-you).</li>
+</ul>
+<p>This data is not transmitted to us. It is readable by you through the app and through the backups you export. On the web build the storage belongs to the browser: it can evict the database at any time, and the app shows a warning when the browser is not promising to keep it. Use a phone or desktop build for lasting data and backups.</p>
+<h2>3. What the app itself does not collect</h2>
+<p>The app does not collect or request your name, email address, phone number, contacts, precise location, health data, or your study content. It has no analytics or crash-reporting library, and it never uploads your cards, reviews, attempts or progress.</p>
+<p>Android builds include the Google AdMob SDK, which processes ad data as described in section 7. That data is handled by Google, is not stored by the app, and never includes your study content.</p>
+<h2>4. Camera, photos and notifications</h2>
+<p>The current build uses these features. Each permission is requested only when you use the feature that needs it:</p>
+<ul>
+  <li><strong>Camera</strong> – when you photograph a mistake to add it to your vault, the app asks for camera access, and the image is stored on your device. It is never uploaded. The iOS app declares <code>NSCameraUsageDescription</code> for this.</li>
+  <li><strong>Photos</strong> – when you import a mistake image, the app uses the operating system's photo picker to let you choose one. It does not request broad access to your photo library (the picker runs outside the app and returns only what you choose), and the chosen image is copied into the app's own storage on your device. The iOS app declares <code>NSPhotoLibraryUsageDescription</code> because App Store policy requires the purpose string for apps that use the picker; the system picker itself asks for no library permission.</li>
+  <li><strong>Notifications</strong> – reminders are opt-in. If you enable them, the app asks for notification permission and schedules the reminders locally on your device. You can turn them off in the app or in system settings.</li>
+</ul>
+<h2>5. Permissions</h2>
+<p>The app asks for a permission only when the corresponding feature needs it. Denying a permission disables that feature; the rest of the app keeps working.</p>
+<h2>6. Focus blocker (Android)</h2>
+<p>On Android, the optional Focus block feature helps you stay off distracting apps while you study. It uses:</p>
+<ul>
+  <li><strong>Usage access</strong> (<code>PACKAGE_USAGE_STATS</code>) to see which app is in the foreground. This is a special access you grant in system settings and can revoke there at any time.</li>
+  <li><strong>Display over other apps</strong> (overlay) to draw the block screen on top of an app you chose to block.</li>
+  <li>A <strong>foreground service</strong> while a block session runs, so the block keeps working when you switch apps or turn the screen off. Its notification carries the Stop action.</li>
+</ul>
+<p>The blocker only reads the foreground app's package name; it does not read what you type or the content of other apps. Foreground-app information is processed <strong>locally on your device only</strong>. It is never sent to us or to any third party, is not used for advertising or profiling, and is not stored on a server. The list of apps you choose to block and the last focus settings stay on your device until you change them, clear the app's data or uninstall the app; foreground-app information itself is never stored. An unlock you granted lasts until it expires, even if you stop the session.</p>
+<h2>7. Advertising (Android)</h2>
+<p>Ads are served by <strong>Google AdMob</strong> on Android builds only. The current build loads the banner on Android only (the AdMob Flutter SDK has no web implementation yet), shows it on home surfaces only (Dashboard and Vault) and never during an attempt, review, capture or grading flow.</p>
+<p>What the AdMob SDK may collect or share (as described by Google for AdMob):</p>
+<ul>
+  <li>your device or advertising identifier and similar device signals;</li>
+  <li>your IP address, and approximate (coarse, IP-derived) location;</li>
+  <li>ad impressions, clicks and other ad interactions;</li>
+  <li>diagnostic data about SDK performance and crashes.</li>
+</ul>
+<p>What the app stores: <strong>nothing from the ad SDK in its database</strong>. No ad identifier or ad interaction is written into the app's database, and your study content is never shared with the ad SDK. The Google consent SDK (UMP) does keep your consent choice in the app's on-device storage (outside the database) so it survives a restart; it is not sent to us, and "Delete all my data" resets it.</p>
+<p>Google and its ad partners use this data to serve, measure and limit ads under Google's own policies:</p>
+<ul>
+  <li>Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+  <li>How Google uses data in partner apps: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+</ul>
+<p>Where required by law (for example in the EEA or UK), a consent prompt is shown before ads are requested, and you can change your choice in the app or your device settings. The banner requests non-personalised ads. If the build you use shows no ads, this section does not apply. There is no ad monetization on iOS.</p>
+<h2>8. Purchases and billing (Google Play, Android)</h2>
+<p>On Android the app can offer an optional one-time unlock, handled by <strong>Google Play Billing</strong>. Google processes the payment; we never see or store your card or payment details, and no receipt is persisted in the app. We only learn whether the entitlement is owned, and the app stores that single yes/no flag locally so it works offline. Refunds and payment disputes are handled by Google Play.</p>
+<p>Web, desktop and iOS builds have no billing in this release: on iOS no ads are shown and no purchases are offered, so the AdMob and Play Billing sections above describe the Android build only.</p>
+<h2>9. Children and age</h2>
+<p>Study Companion is intended for an audience aged <strong>13 and over</strong> and is not directed at children under 13. We do not knowingly collect information from children under 13. If a parent or guardian believes a child has provided information, contact us and we will help you delete it (uninstalling the app removes the local data).</p>
+<h2>10. Backup, export and deletion</h2>
+<ul>
+  <li><strong>Export/backup</strong> – in the Android, iOS and desktop builds you can export your database and images as a zip file from within the app (Settings → Data). You choose where it goes; it is not sent to us. Backups are not encrypted, so store them somewhere safe. The web build currently has no backup export or import; use a phone or desktop build for that.</li>
+  <li><strong>Import</strong> – you can restore a backup zip you picked. The app asks you to confirm first, because import replaces the study data currently on the device.</li>
+  <li><strong>Device backups</strong> – your phone's own backup (iCloud on iOS, Google on Android) may keep a copy of app data until it is replaced; the app itself never uploads one, and Android's platform backup is disabled for it.</li>
+  <li><strong>Deletion</strong> – you can delete individual cards in the app. Settings → "Delete all my data" removes every mistake, review, attempt, syllabus tick, setting and saved photo from the device, and stops any focus block; your install record (used for the v1.0 cohort) is kept. Uninstalling the app or clearing its data deletes the rest. Because we hold no copy, we cannot recover your data for you after deletion.</li>
+</ul>
+<h2>11. Retention</h2>
+<p>We retain no server-side copy of your study data, so there is nothing for us to retain or delete. Data on your device stays until you delete it or uninstall the app. Ad and purchase records held by Google are retained under Google's policies.</p>
+<h2>12. Security</h2>
+<p>Your data is kept in the app's private sandbox, protected by your device's operating-system permissions. No method of storage is perfectly secure, so keep your device and your exported backups protected.</p>
+<h2>13. International users</h2>
+<p>Your study data is processed on your own device. Where Google handles ad or payment data, it does so under its own terms and policies, including cross-border transfers described there.</p>
+<h2>14. Google Play Data Safety</h2>
+<p>The Data Safety section of the Google Play listing describes the same data handling as this policy: the data the AdMob SDK processes (device or other IDs, approximate location, app interactions and diagnostics, for advertising), the purchase data handled by Google Play, and the fact that study content is not collected. If the SDK, its configuration or the billing surface changes, that section is updated together with this policy.</p>
+<h2>15. Changes to this policy</h2>
+<p>We may update this policy as features ship. The current version is always in this file in the app's source repository, with the "Last updated" date above. The same file is the canonical policy referenced from the in-app summary.</p>
+<h2>16. Contact</h2>
+<p>Questions or requests about privacy: <strong>noxedus2008@gmail.com</strong>.</p>
+</body>
+</html>

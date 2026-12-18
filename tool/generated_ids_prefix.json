@@ -1,0 +1,462 @@
+{
+  "tpl_ar_ohms_law": {
+    "count": 16,
+    "sha256": "73d685e0e629222f7cc150b23522baa6f5ce0ee018904097f2713c25214c8b9d"
+  },
+  "tpl_bio_autosomes": {
+    "count": 50,
+    "sha256": "6ebec85dc3298bdde74ec3f848c5fbff6df5c24482e26120613a6c37c32915c3"
+  },
+  "tpl_bio_base_at_count": {
+    "count": 120,
+    "sha256": "44f7e512c1e5933125a4b5b8060ea190a670004e0d00e0757213c50c3492740c"
+  },
+  "tpl_bio_blood_group": {
+    "count": 6,
+    "sha256": "1869d3fe6f9054fea0e371fffbc4e282f7f7087e94fca7cc27cacc1e9f14b970"
+  },
+  "tpl_bio_cell_division": {
+    "count": 12,
+    "sha256": "8bdeefae0a7f832fffa489eff647a9e5f5e0fe88eaa49af357a032e06c8462fc"
+  },
+  "tpl_bio_chromatids_metaphase": {
+    "count": 50,
+    "sha256": "1efd7116bc0fed99439b7cf5ab220ae98aae51f54ff74c96cc5ced8fd323e18e"
+  },
+  "tpl_bio_chromosome_number": {
+    "count": 8,
+    "sha256": "f796087457291ea7551b5bacbac689fec035f7a001f0c743aa5e649879bdca67"
+  },
+  "tpl_bio_chromosome_number_numdec": {
+    "count": 5,
+    "sha256": "ad2b955a4144f7709d6af69d8f046131a609fa8803c21299db58436bb3e201d8"
+  },
+  "tpl_bio_chromosome_number_numint": {
+    "count": 5,
+    "sha256": "0654981d38f2b4b996399981ef28adf8440dec5c90e867bc8c130c16d902506f"
+  },
+  "tpl_bio_codons": {
+    "count": 1991,
+    "sha256": "314ce818ad94dc1d1598163f7f08b70b14b42013acf674a94e3ead8e03bda80b"
+  },
+  "tpl_bio_codons_numdec": {
+    "count": 1,
+    "sha256": "f317ba4623c83b97b5cdbb82d0928a881c07841cc7e4d2b25e98e84e07a06524"
+  },
+  "tpl_bio_codons_numint": {
+    "count": 1,
+    "sha256": "cfde8318513bd2a1198b7d7de4e4a6e4885bba4eadb2ba9288f826e031afdff4"
+  },
+  "tpl_bio_gamete_yield": {
+    "count": 400,
+    "sha256": "5c270de08e08acf75ef8ebdd68159761e4818ec81e742696f62dbdcd1b66fef0"
+  },
+  "tpl_bio_gamete_yield_numdec": {
+    "count": 2,
+    "sha256": "1410aef3e6e17c52b5590c675788eba759ea7b075ae6f3e4ec5bc52ca016f170"
+  },
+  "tpl_bio_gamete_yield_numint": {
+    "count": 2,
+    "sha256": "eb67287001a3e318b0b40ba9d66b045d83987f5f0b444552545f1d18c7163e50"
+  },
+  "tpl_chem_atomic_number": {
+    "count": 24,
+    "sha256": "ed6b4b6ac159d803b563b5165cdb93291b3698e3744b6d3960d184f037e0d5e4"
+  },
+  "tpl_chem_atomic_number_numdec": {
+    "count": 2,
+    "sha256": "f4e35eb85833195ef17809afc6db1c91d7c618b4b0ce798dbb2b902eac61c029"
+  },
+  "tpl_chem_atomic_number_numint": {
+    "count": 2,
+    "sha256": "f8098738dd26ba363e833f748d7f3facd1c20adce69ebd65df0a89a47227016c"
+  },
+  "tpl_chem_atoms_in_molecule": {
+    "count": 2400,
+    "sha256": "0689060fc0f3a18898919b7ae37b1809328d72ba04c70df1d94a196c793fc30c"
+  },
+  "tpl_chem_dilution2": {
+    "count": 160,
+    "sha256": "580bad8fb7ae517f6446d932f693b763772d8710d7a84d3152a2dfba766816c8"
+  },
+  "tpl_chem_electrons_neutral": {
+    "count": 30,
+    "sha256": "e70c89d587110114a6e84e597192a07d86584f70443b8e22d22c836cf00ca47e"
+  },
+  "tpl_chem_gas_volume_stp": {
+    "count": 100,
+    "sha256": "b65c5d345250bfe18721f711c82a136363e6dd2d1460a0ff73ee852ca90a577d"
+  },
+  "tpl_chem_mass_moles_x": {
+    "count": 1200,
+    "sha256": "1d4052df53f0c8d328df00387b7f5d0aad2315e1260d8b68f26d691774da4954"
+  },
+  "tpl_chem_molarity": {
+    "count": 124,
+    "sha256": "a8811a338a98612d4045b91fafa4442747caf259bd72edb975fe3b70b349ce9f"
+  },
+  "tpl_chem_molarity_numdec": {
+    "count": 2,
+    "sha256": "c9ce1560120a7f52beab19fd80a89bf9953980c9d12a88c7e6679aa4889e1bff"
+  },
+  "tpl_chem_molarity_numint": {
+    "count": 2,
+    "sha256": "54cfc7fe41dece21bf1cc8f57e5b52b5e9bab98726f50795ca4db55d56bdb134"
+  },
+  "tpl_chem_moles_mass": {
+    "count": 16,
+    "sha256": "c92944ef8f5503af2eaaf1336544c07964b5ac66d3efc68437220abfbdf0060f"
+  },
+  "tpl_chem_moles_mass_numdec": {
+    "count": 2,
+    "sha256": "7f672c2f08b75bb0abd67be537b364b00782d8fac72484b5b8aaafc1a9460257"
+  },
+  "tpl_chem_moles_mass_numint": {
+    "count": 2,
+    "sha256": "98bc31af3355a111146e12aba5f692467bacadd993b0ea5e59c16263fa3681e6"
+  },
+  "tpl_chem_moles_mass_x": {
+    "count": 1200,
+    "sha256": "a747c20b360c964860443c2c74ddcb89745d3b0d78161bdb203e59add5a30655"
+  },
+  "tpl_chem_ph_strong_acid": {
+    "count": 7,
+    "sha256": "215e3aec0b6d399f6824a8a35fce974a747aa903e7df1faddfbb05af287077c1"
+  },
+  "tpl_chem_ph_strong_acid_numdec": {
+    "count": 2,
+    "sha256": "5200fcd311945e568fd5c96f59bd0b4e6c303305c3181b75bda65787a838f3d7"
+  },
+  "tpl_chem_ph_strong_acid_numint": {
+    "count": 2,
+    "sha256": "85d76978212ce80f878d1455563db1ce5b13ca037cb1c10986a8ab65ff51e19b"
+  },
+  "tpl_chem_ph_strong_base": {
+    "count": 7,
+    "sha256": "b67d5993388d135e26b686b92847f0ea9651f897039dee033bc79790d9688361"
+  },
+  "tpl_chem_protons_neutral": {
+    "count": 24,
+    "sha256": "97912ea970d1fc0195f93eb04fdf04529f8abd2c66c5b513da1c931413b26ea3"
+  },
+  "tpl_chem_stp_moles": {
+    "count": 100,
+    "sha256": "ffd49d5251a4013037b1e7126d95268a7e52b76fe6ec4b5993aa499f8d1295ab"
+  },
+  "tpl_math_ap_nth": {
+    "count": 4410,
+    "sha256": "4184abc0b812096becf412015a53c418c4d19de68e6f871eefd8e18a55ded883"
+  },
+  "tpl_math_ap_nth_numdec": {
+    "count": 2,
+    "sha256": "b74c11db2f8f45e9a6b8fb145606a77d7062b1ca05230ac7c3b02a267e41d391"
+  },
+  "tpl_math_ap_nth_numint": {
+    "count": 2,
+    "sha256": "dc872609db031a49ac92281682a8057dbebae2c9c38137cdf79b40c1f7ef4ff0"
+  },
+  "tpl_math_ap_sum": {
+    "count": 1560,
+    "sha256": "be96214a18eba3f372eb56861b215c97db34ddf475c476ab7663dc8cfb09a940"
+  },
+  "tpl_math_area_line": {
+    "count": 108,
+    "sha256": "92404a4593ec9057ad9c2c2f6d42c51f83f6857abab9ad4462c0233ea91f3e2e"
+  },
+  "tpl_math_area_line_numdec": {
+    "count": 2,
+    "sha256": "e687f54ea9eaf6c014b06a4be3786840b4df415b4c1d5687a15f88fe54f464d2"
+  },
+  "tpl_math_area_line_numint": {
+    "count": 2,
+    "sha256": "03e58a0777f398df551ad6665ce5825c7c4c1ae92d37947f9213b83ad9f4da2b"
+  },
+  "tpl_math_composite": {
+    "count": 2352,
+    "sha256": "2e0fa19393462a857d2849c6f6349dbb448c6d57cdebb57fcdb782d0ba9be237"
+  },
+  "tpl_math_composite_numdec": {
+    "count": 2,
+    "sha256": "09d30972c8c24dc5aaff8c5ed75914c90bf97466fba0496a400d2fd39ccf7797"
+  },
+  "tpl_math_composite_numint": {
+    "count": 2,
+    "sha256": "1eba2f0971ac81d096fe8fff257cfe6f4171ff3237770241e1790d2ede40decd"
+  },
+  "tpl_math_cube": {
+    "count": 79,
+    "sha256": "c116ec73b15e9ec1388448a609845480614f92db70c3d22f74bc56f2ac980732"
+  },
+  "tpl_math_derivative_power": {
+    "count": 80,
+    "sha256": "8b67bd662c92f5aaa10ded6bdd7d079c95ef45ce66575a0effc20f24fdf11904"
+  },
+  "tpl_math_derivative_power_numdec": {
+    "count": 2,
+    "sha256": "fcc9cf0a6d4e3c7280fc71dc48e7a69d1d4ef5065fe53f8ba1fc1e0062bf2f58"
+  },
+  "tpl_math_derivative_power_numint": {
+    "count": 2,
+    "sha256": "5df631ae7a32f4442ffb69a5dc21de394b0f46049bef57c54734b0e3d1bbaa8e"
+  },
+  "tpl_math_det2x2": {
+    "count": 1872,
+    "sha256": "1e48acb13ed164a3766172d764b33b17143b9582afe409c9de7efedd72a8a545"
+  },
+  "tpl_math_det2x2_numdec": {
+    "count": 2,
+    "sha256": "9521d3d66428441e6117a1ec85d3818175bea3f2b3ec8e5736d456da8956bcf7"
+  },
+  "tpl_math_det2x2_numint": {
+    "count": 2,
+    "sha256": "28049327be599b9a1c78737132d1f24114dd275045a09a9ef7403e3b83f9248e"
+  },
+  "tpl_math_fraction_decimal": {
+    "count": 6,
+    "sha256": "645e4e99ff81ea0238597d4cc64fc9384bb589ff23922712b25dd1a348e24685"
+  },
+  "tpl_math_function_count": {
+    "count": 25,
+    "sha256": "acfd4875c568376b2aaa6a600af26aa4658a8dc90f0b04fa6351092515f5408d"
+  },
+  "tpl_math_function_count_numdec": {
+    "count": 2,
+    "sha256": "efaac052f2f03101e6879b62d6c64da5fd2a1162acf830ed08a28c503cace9f1"
+  },
+  "tpl_math_function_count_numint": {
+    "count": 2,
+    "sha256": "4681bfe8e041c4abaff192d34ded9f51690f74efd178083bc0acc684db3f6817"
+  },
+  "tpl_math_gp_nth": {
+    "count": 120,
+    "sha256": "cb311256bd6803c852d00e26f0b8ee8376479300f2d230be858a880ae8e72e4c"
+  },
+  "tpl_math_integral_power": {
+    "count": 114,
+    "sha256": "55910d6789e084005a1c445097725a00daa1fbdc864754883fbbc2bd9340108e"
+  },
+  "tpl_math_linear_eq": {
+    "count": 2772,
+    "sha256": "3d687a122a91960affc3c9e9dad522679ed142fbdf8517fc71b737ac61cd3ce6"
+  },
+  "tpl_math_lp_max": {
+    "count": 891,
+    "sha256": "e036409d2f403705946f54ac7e1e0fe3622203209a5a9925975b48f1fe978f1b"
+  },
+  "tpl_math_lp_max_numdec": {
+    "count": 2,
+    "sha256": "4683f1bfb4560d813af2bf1bb988209adda09640cdc80e86ddc149864feaefe0"
+  },
+  "tpl_math_lp_max_numint": {
+    "count": 2,
+    "sha256": "726819784bd2fd743081d67e86a6ddcd0568821183aca99f604637469d54eac7"
+  },
+  "tpl_math_multi_divisibility": {
+    "count": 428,
+    "sha256": "c07a8c55dc0ad92b122a4199e6f4b577f62939557d218b3fa756c0bc6402969a"
+  },
+  "tpl_math_ncr": {
+    "count": 50,
+    "sha256": "c963877f2a7f8fd7277e426b3f7201be15423453a72b9e08ef9fe9dd718fe531"
+  },
+  "tpl_math_ncr_numdec": {
+    "count": 2,
+    "sha256": "5757a9711ed60b87905b671c946ab8424f637e20b13c177f68eac065bd892aea"
+  },
+  "tpl_math_ncr_numint": {
+    "count": 2,
+    "sha256": "61f54e0b8803e06b98f1ab6ae9fcbbdcf43727c5dabf07f07a41e206839bf9cf"
+  },
+  "tpl_math_percentage": {
+    "count": 400,
+    "sha256": "3fe1ca90955a6c0f8e677634a057c18f9f03c03d4cc8ca66dee21418cd6f35f8"
+  },
+  "tpl_math_quadratic_roots_product": {
+    "count": 252,
+    "sha256": "0406b92b59ca301d4d1c79ba4456db73efeaa1ff947f903835165b9cd7d831bf"
+  },
+  "tpl_math_quadratic_roots_sum": {
+    "count": 600,
+    "sha256": "beb03975f69a4da168a8571e87f882a4e6d84f4d68f236c3b1bf2c14f227dd03"
+  },
+  "tpl_math_quadratic_roots_sum_numdec": {
+    "count": 2,
+    "sha256": "f17c1ce524b007a4152134a79731d95ef5ff18366fb7a4ad10aeeecb6bccfc18"
+  },
+  "tpl_math_quadratic_roots_sum_numint": {
+    "count": 2,
+    "sha256": "b90c81a11c106b8d5fb2726170309bf3756ad102d4b787c45a60e42993937902"
+  },
+  "tpl_math_square": {
+    "count": 499,
+    "sha256": "17afc3ad13df053274bec3494795d674e7fd2f9123ea5a06d4ec58e94d60321b"
+  },
+  "tpl_math_square_numdec": {
+    "count": 2,
+    "sha256": "54ac1cae34e35c155b09e90002711daacff32742115f5157378611307e324424"
+  },
+  "tpl_math_square_numint": {
+    "count": 2,
+    "sha256": "ccfb9f14d01047eba98036aa247b23e0b1ff20a4544a36b05d7464fb1b51a9ea"
+  },
+  "tpl_math_sum_n": {
+    "count": 596,
+    "sha256": "81ff916f52efc352163d55f3516498a2ae6d2c983de3e150580b9573392d59dc"
+  },
+  "tpl_phy_capacitor_charge": {
+    "count": 500,
+    "sha256": "37b1f61bad34a50316d76c0be0373c532d20b6954cfe5ac2e73d97e39a08f4c0"
+  },
+  "tpl_phy_capacitor_charge_numdec": {
+    "count": 2,
+    "sha256": "32bfd15b411a9278d4c590ea0ea3eda588d91196ebe39dbf6cff6198e8aabc38"
+  },
+  "tpl_phy_capacitor_charge_numint": {
+    "count": 2,
+    "sha256": "7c0a31d60ba1cb13dcff46abb672cf5f6519e544b4d92c5491cb47d040f18965"
+  },
+  "tpl_phy_density": {
+    "count": 400,
+    "sha256": "84d6f63c861c37fd09b6f3366a3f4b0679d4112a7f2ea0ccff277b42ecba3f6b"
+  },
+  "tpl_phy_density_numdec": {
+    "count": 2,
+    "sha256": "63d8466434fefae2005a03bd61f162f2fe91a5653c9c124bff60ee3faef0644c"
+  },
+  "tpl_phy_density_numint": {
+    "count": 2,
+    "sha256": "a572c2c7e70b231b2e25d7549c46fc3663af70ab08ff078ebf1068520aae2808"
+  },
+  "tpl_phy_force": {
+    "count": 400,
+    "sha256": "62da7125d74eb4b3c37a73a9fca07a860b64a65a5b3d726f26cd491fea22e702"
+  },
+  "tpl_phy_force_numdec": {
+    "count": 2,
+    "sha256": "23468ddbbcfa465f937ea09678eac1cd4fde1ecc241f21ae1ea009a3c6421b18"
+  },
+  "tpl_phy_force_numint": {
+    "count": 2,
+    "sha256": "8f5c37fa9fa63675c14e506028ff20d4562235eda92a1bf3e2f0056a79af9859"
+  },
+  "tpl_phy_ke_ratio": {
+    "count": 9,
+    "sha256": "083d3a71acb423a1a406ba52f83048314adb7b767edaa14a3a2ccefd6418bfe9"
+  },
+  "tpl_phy_kinetic_energy": {
+    "count": 225,
+    "sha256": "33a4d9b4552d9aba695756625a09c9517b3e715a9ec8812f5837191b90fa6e42"
+  },
+  "tpl_phy_kinetic_energy_numdec": {
+    "count": 2,
+    "sha256": "1e86c48293aa34e421057c00c024df9ca4ec271be25cb62486cb2acc04ef0a9a"
+  },
+  "tpl_phy_kinetic_energy_numint": {
+    "count": 2,
+    "sha256": "5685b04fd8c35529deee9519d15fef9c1eb13724acdaffa694887a8b0aa3bef3"
+  },
+  "tpl_phy_magnetic_moment": {
+    "count": 800,
+    "sha256": "3d5a315b79076fdfee74bd881327a93ed6b2fafba2f401654e15424bc4c2d468"
+  },
+  "tpl_phy_magnetic_moment_numdec": {
+    "count": 2,
+    "sha256": "4d050a0db2fcc872a901d7508919aa799bbb479333c1b1e4d3af38dbceb56486"
+  },
+  "tpl_phy_magnetic_moment_numint": {
+    "count": 2,
+    "sha256": "c624385c318026bb5f84a79ccd6e3be2e5b4fdfe507fa63dd850ddf246bae318"
+  },
+  "tpl_phy_momentum": {
+    "count": 400,
+    "sha256": "fc290e93353fb2ba36e316fc0a13208d6fcd84ed671ee3362c075f574f590a46"
+  },
+  "tpl_phy_num_decimal_speed": {
+    "count": 200,
+    "sha256": "019ef97f4ac9cb94d683f53a7cd665aca30e859ced4693f4085e91c4f10f58b1"
+  },
+  "tpl_phy_ohms_law": {
+    "count": 66,
+    "sha256": "1aaa9e2a0355f6dd66d685e13b3329355e769e32f0dce4344a7e7b846e84cb65"
+  },
+  "tpl_phy_ohms_law_numdec": {
+    "count": 2,
+    "sha256": "a25cf90beb11565b39d6367d358645bc3d5143763277f3916a2eba0cd6ef8363"
+  },
+  "tpl_phy_ohms_law_numint": {
+    "count": 2,
+    "sha256": "af8a079eead0b58c347b0089dc02c073b124bae2bf267e3e051de832920cd3a1"
+  },
+  "tpl_phy_parallel_resistance": {
+    "count": 54,
+    "sha256": "6c003e94fb54a56881329ba01c2ecc8d815574f510dbc74e76c12f8c8fd1a2c8"
+  },
+  "tpl_phy_period_freq": {
+    "count": 10,
+    "sha256": "142eccf0325a60729dee0d136753cf75d0da8ef1ed0a4eedd42a8ecef834bbb5"
+  },
+  "tpl_phy_period_freq_numdec": {
+    "count": 2,
+    "sha256": "e5fd007f8637ea7ef66fd6ba9060c023d0ce00985fd2a544c5f7159b95cf2625"
+  },
+  "tpl_phy_period_freq_numint": {
+    "count": 2,
+    "sha256": "47e5174fc31701a3561497e87d371b67424cd70030e40dd79348d8b68790c624"
+  },
+  "tpl_phy_potential_energy": {
+    "count": 80,
+    "sha256": "c4fa44ad512f93127a9e30e3d41169e493d77695c692fa75dd96fa277b8ca6f5"
+  },
+  "tpl_phy_power_electric": {
+    "count": 132,
+    "sha256": "216a6c28526804a8f7ecb42661d666d2c895ba81595df7dc070578aa61380587"
+  },
+  "tpl_phy_pressure": {
+    "count": 158,
+    "sha256": "1305db1ba3ad0a5758f65d6535e69d30a2d6494b8b76ffc3a6568f53f61baf79"
+  },
+  "tpl_phy_series_resistance": {
+    "count": 900,
+    "sha256": "4e7b018a8cf0d5bc0e490817854fc81ff6613d0d82c94081b864e9ae514750c3"
+  },
+  "tpl_phy_speed": {
+    "count": 600,
+    "sha256": "ebd8db45c6eeddfc6f99996a2ff8d835f2250a1aacc4289bb88bd8d69dfc009f"
+  },
+  "tpl_phy_speed_numdec": {
+    "count": 2,
+    "sha256": "8ed7a8ab16a82e2faf7c009b3afa16e14ab5f14da42f15eaf80c140fb89057bb"
+  },
+  "tpl_phy_speed_numint": {
+    "count": 2,
+    "sha256": "c5134248689d7d228a0972801903b73e067c1c72c5d8f614c1b48000ce46ece8"
+  },
+  "tpl_phy_wave_speed": {
+    "count": 200,
+    "sha256": "586b14d2200f48469d7bb254c70ae2cefdb4556923b235ac90269da26686be39"
+  },
+  "tpl_phy_wave_speed_numdec": {
+    "count": 2,
+    "sha256": "2d58c2ef7969d1110f9234e43192970b01a69d0417b638d6aabec4c192342553"
+  },
+  "tpl_phy_wave_speed_numint": {
+    "count": 2,
+    "sha256": "95d328453b8de80278d383071e3683a1513684ac3d4aeb9b29079e9c5b150143"
+  },
+  "tpl_phy_work": {
+    "count": 900,
+    "sha256": "20e6ec994d1213992f38083c76d3dd205ab452938d5b549665326d2c9f2354b0"
+  },
+  "tpl_phy_young_modulus": {
+    "count": 192,
+    "sha256": "e2c2b5ae07d92231cd021e178b9e25c9e5072b74d43ff5685befe97f4de8011c"
+  },
+  "tpl_phy_young_modulus_numdec": {
+    "count": 2,
+    "sha256": "6c5deca6c372135a958cc12b0c89f05d29429e52c1ad34e30aa96e8dcfcf2e29"
+  },
+  "tpl_phy_young_modulus_numint": {
+    "count": 2,
+    "sha256": "ae5ef8d9f7bc52fcf51b3bafa0691b38c7df2a0171b9e390e96d8f31a2a607e4"
+  }
+}

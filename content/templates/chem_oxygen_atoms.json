@@ -1,0 +1,33 @@
+{
+  "id": "tpl_chem_oxygen_moles",
+  "exam": "NEET",
+  "examMask": 4,
+  "subject": "CHEMISTRY",
+  "chapterId": "chem-01-some-basic-concepts-of-chemistry",
+  "topicId": "mole-concept",
+  "type": "NUM_INT",
+  "params": {
+    "m": {
+      "values": [
+        16,
+        32,
+        64,
+        80
+      ]
+    }
+  },
+  "constraints": [
+    "m > 0"
+  ],
+  "stem": "How many moles of oxygen atoms are present in {{m}} g of oxygen gas (O2, M = 32 g/mol)?",
+  "answer": "m / 16",
+  "difficulty": "2 + (m > 40)",
+  "solution": [
+    "Moles of O2 = {{m}} / 32.",
+    "Each O2 has 2 oxygen atoms: total = 2 x {{m}}/32 = {{m}}/16 = {{answer}} mol."
+  ],
+  "tags": [
+    "multi-step",
+    "mole-concept"
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "right_triangle.png": {
+    "family": "geometry",
+    "caption": "Right triangle with the opposite side 3 and the adjacent side 4.",
+    "omitted": []
+  },
+  "punnett_aa.png": {
+    "family": "genetics",
+    "caption": "Punnett square for the cross Aa x Aa.",
+    "omitted": []
+  },
+  "series_circuit.png": {
+    "family": "circuit",
+    "caption": "Series circuit: a 20 V battery with R1 = 4 ohm and R2 = 6 ohm.",
+    "omitted": []
+  },
+  "circuit_series_full.png": {
+    "family": "circuit",
+    "caption": "Series circuit: battery V, resistors R1 and R2, switch.",
+    "omitted": []
+  },
+  "circuit_series_omit.png": {
+    "family": "circuit",
+    "caption": "The same series circuit with the R2 label and the switch left out - name what is missing.",
+    "omitted": [
+      "R2 label",
+      "switch"
+    ]
+  },
+  "circuit_parallel_new.png": {
+    "family": "circuit",
+    "caption": "New setup: R1 and R2 in parallel across the battery.",
+    "omitted": []
+  },
+  "ray_convex_full.png": {
+    "family": "ray-optics",
+    "caption": "Convex lens with object O, focal points F and three rays.",
+    "omitted": []
+  },
+  "ray_convex_omit.png": {
+    "family": "ray-optics",
+    "caption": "Convex lens with the focal points left out - locate F from the ray paths.",
+    "omitted": [
+      "focal points"
+    ]
+  },
+  "ray_concave_new.png": {
+    "family": "ray-optics",
+    "caption": "New setup: concave lens, rays diverging after refraction.",
+    "omitted": []
+  },
+  "freebody_incline_full.png": {
+    "family": "free-body",
+    "caption": "Block on a rough incline with weight, normal and friction drawn.",
+    "omitted": []
+  },
+  "freebody_incline_omit.png": {
+    "family": "free-body",
+    "caption": "The same block with every force label left out - name each force.",
+    "omitted": [
+      "force labels"
+    ]
+  },
+  "freebody_force_angle_new.png": {
+    "family": "free-body",
+    "caption": "New setup: a block on flat ground with a pulling force at angle theta.",
+    "omitted": []
+  },
+  "wave_snapshot_full.png": {
+    "family": "waves",
+    "caption": "A wave snapshot with amplitude A and wavelength lambda marked.",
+    "omitted": []
+  },
+  "wave_snapshot_omit.png": {
+    "family": "waves",
+    "caption": "The same wave with the A and lambda marks left out.",
+    "omitted": [
+      "amplitude mark",
+      "wavelength mark"
+    ]
+  },
+  "wave_beats_new.png": {
+    "family": "waves",
+    "caption": "New setup: two close frequencies produce a beats envelope.",
+    "omitted": []
+  },
+  "graph_vi.png": {
+    "family": "graph",
+    "caption": "V-I characteristic: a straight line through the origin, slope R.",
+    "omitted": []
+  },
+  "graph_pv_cycle.png": {
+    "family": "graph",
+    "caption": "A rectangular p-V cycle 1 -> 2 -> 1.",
+    "omitted": []
+  },
+  "energy_levels_full.png": {
+    "family": "energy-levels",
+    "caption": "Three energy levels with a photon emitted in a downward transition.",
+    "omitted": []
+  },
+  "energy_levels_omit.png": {
+    "family": "energy-levels",
+    "caption": "The same levels with the photon label left out - what is the arrow?",
+    "omitted": [
+      "photon label"
+    ]
+  },
+  "magnetic_wire_full.png": {
+    "family": "magnetism",
+    "caption": "A straight wire carrying current out of the page, with concentric field lines and the radius r marked.",
+    "omitted": []
+  },
+  "magnetic_wire_omit.png": {
+    "family": "magnetism",
+    "caption": "The same field lines with the labels left out - which way do they point?",
+    "omitted": [
+      "current and radius labels"
+    ]
+  },
+  "magnetic_loop_new.png": {
+    "family": "magnetism",
+    "caption": "New setup: the field of a current loop.",
+    "omitted": []
+  },
+  "motion_vt.png": {
+    "family": "graph",
+    "caption": "A v-t graph: the shaded area under the line is the distance.",
+    "omitted": []
+  },
+  "motion_xt_new.png": {
+    "family": "graph",
+    "caption": "New setup: an x-t graph for uniformly accelerated motion (a parabola).",
+    "omitted": []
+  },
+  "titration_strong.png": {
+    "family": "titration",
+    "caption": "pH against volume added for a strong acid-base titration; the equivalence point is marked.",
+    "omitted": []
+  },
+  "titration_weak_new.png": {
+    "family": "titration",
+    "caption": "New setup: the same titration with a weak acid - a lower starting pH and a shorter jump.",
+    "omitted": []
+  }
+}

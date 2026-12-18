@@ -1,0 +1,2175 @@
+{
+  "paper_id": "fixture-neet-180",
+  "source_label": "Fixture NEET Mock",
+  "exam_config": "neet-2025/26",
+  "sitting_label": "Fixture Sitting 1",
+  "duration_min": 180,
+  "window_min": 195,
+  "questions": [
+    {
+      "stem_text": "Fixture Q1: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-01-units-and-measurements",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q2: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-02-motion-in-a-straight-line",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q3: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-03-motion-in-a-plane",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q4: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-04-laws-of-motion",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q5: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-05-work-energy-and-power",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q6: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-06-system-of-particles-and-rotational-motion",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q7: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-07-gravitation",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q8: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-08-mechanical-properties-of-solids",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q9: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-09-mechanical-properties-of-fluids",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q10: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-10-thermal-properties-of-matter",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q11: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-11-thermodynamics",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q12: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-12-kinetic-theory",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q13: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-13-oscillations",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q14: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-14-waves",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q15: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-15-electric-charges-and-fields",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q16: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-16-electrostatic-potential-and-capacitance",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q17: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-17-current-electricity",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q18: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-18-moving-charges-and-magnetism",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q19: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-19-magnetism-and-matter",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q20: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-20-electromagnetic-induction",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q21: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-21-alternating-current",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q22: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-22-electromagnetic-waves",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q23: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-23-ray-optics-and-optical-instruments",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q24: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-24-wave-optics",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q25: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-25-dual-nature-of-radiation-and-matter",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q26: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-26-atoms",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q27: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-27-nuclei",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q28: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-28-semiconductor-electronics-materials-devices-and-simple-circuits",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q29: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-01-some-basic-concepts-of-chemistry",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q30: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-02-structure-of-atom",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q31: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "chem-03-classification-of-elements-and-periodicity-in-properties",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q32: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "chem-04-chemical-bonding-and-molecular-structure",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q33: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-05-chemical-thermodynamics",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q34: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-06-equilibrium",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q35: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "chem-07-redox-reactions",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q36: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "chem-08-organic-chemistry-some-basic-principles-and-techniques",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q37: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-09-hydrocarbons",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q38: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-10-solutions",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q39: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "chem-11-electrochemistry",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q40: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "chem-12-chemical-kinetics",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q41: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-13-d-and-f-block-elements",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q42: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-14-coordination-compounds",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q43: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "chem-15-haloalkanes-and-haloarenes",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q44: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "chem-16-alcohols-phenols-and-ethers",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q45: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-17-aldehydes-ketones-and-carboxylic-acids",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q46: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-18-amines",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q47: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "chem-19-biomolecules",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q48: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-01-the-living-world",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q49: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-02-biological-classification",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q50: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-03-plant-kingdom",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q51: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-04-animal-kingdom",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q52: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-05-morphology-of-flowering-plants",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q53: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-06-anatomy-of-flowering-plants",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q54: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-07-structural-organisation-in-animals",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q55: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-08-cell-the-unit-of-life",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q56: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-09-biomolecules",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q57: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-10-cell-cycle-and-cell-division",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q58: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-11-photosynthesis-in-higher-plants",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q59: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-12-respiration-in-plants",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q60: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-13-plant-growth-and-development",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q61: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-14-breathing-and-exchange-of-gases",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q62: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-15-body-fluids-and-circulation",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q63: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-16-excretory-products-and-their-elimination",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q64: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-17-locomotion-and-movement",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q65: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-18-neural-control-and-coordination",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q66: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-19-chemical-coordination-and-integration",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q67: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-20-sexual-reproduction-in-flowering-plants",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q68: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-21-human-reproduction",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q69: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-22-reproductive-health",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q70: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-23-principles-of-inheritance-and-variation",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q71: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-24-molecular-basis-of-inheritance",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q72: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-25-evolution",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q73: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-26-human-health-and-diseases",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q74: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-27-microbes-in-human-welfare",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q75: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-28-biotechnology-principles-and-processes",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q76: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-29-biotechnology-and-its-applications",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q77: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-30-organisms-and-populations",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q78: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-31-ecosystem",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q79: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-32-biodiversity-and-its-conservation",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q80: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-01-units-and-measurements",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q81: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-02-motion-in-a-straight-line",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q82: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-03-motion-in-a-plane",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q83: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-04-laws-of-motion",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q84: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-05-work-energy-and-power",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q85: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-06-system-of-particles-and-rotational-motion",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q86: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-07-gravitation",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q87: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-08-mechanical-properties-of-solids",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q88: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-09-mechanical-properties-of-fluids",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q89: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-10-thermal-properties-of-matter",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q90: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-11-thermodynamics",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q91: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-12-kinetic-theory",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q92: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-13-oscillations",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q93: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-14-waves",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q94: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-15-electric-charges-and-fields",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q95: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-16-electrostatic-potential-and-capacitance",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q96: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-17-current-electricity",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q97: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-18-moving-charges-and-magnetism",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q98: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-19-magnetism-and-matter",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q99: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-20-electromagnetic-induction",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q100: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-21-alternating-current",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q101: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-22-electromagnetic-waves",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q102: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-23-ray-optics-and-optical-instruments",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q103: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-24-wave-optics",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q104: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-25-dual-nature-of-radiation-and-matter",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q105: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-26-atoms",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q106: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-27-nuclei",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q107: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-28-semiconductor-electronics-materials-devices-and-simple-circuits",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q108: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "chem-01-some-basic-concepts-of-chemistry",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q109: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-02-structure-of-atom",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q110: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-03-classification-of-elements-and-periodicity-in-properties",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q111: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "chem-04-chemical-bonding-and-molecular-structure",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q112: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "chem-05-chemical-thermodynamics",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q113: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-06-equilibrium",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q114: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-07-redox-reactions",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q115: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "chem-08-organic-chemistry-some-basic-principles-and-techniques",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q116: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "chem-09-hydrocarbons",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q117: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-10-solutions",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q118: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-11-electrochemistry",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q119: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "chem-12-chemical-kinetics",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q120: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "chem-13-d-and-f-block-elements",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q121: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-14-coordination-compounds",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q122: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-15-haloalkanes-and-haloarenes",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q123: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "chem-16-alcohols-phenols-and-ethers",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q124: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "chem-17-aldehydes-ketones-and-carboxylic-acids",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q125: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-18-amines",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q126: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-19-biomolecules",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q127: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-01-the-living-world",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q128: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-02-biological-classification",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q129: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-03-plant-kingdom",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q130: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-04-animal-kingdom",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q131: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-05-morphology-of-flowering-plants",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q132: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-06-anatomy-of-flowering-plants",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q133: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-07-structural-organisation-in-animals",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q134: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-08-cell-the-unit-of-life",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q135: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-09-biomolecules",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q136: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-10-cell-cycle-and-cell-division",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q137: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-11-photosynthesis-in-higher-plants",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q138: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-12-respiration-in-plants",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q139: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-13-plant-growth-and-development",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q140: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-14-breathing-and-exchange-of-gases",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q141: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-15-body-fluids-and-circulation",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q142: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-16-excretory-products-and-their-elimination",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q143: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-17-locomotion-and-movement",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q144: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-18-neural-control-and-coordination",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q145: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-19-chemical-coordination-and-integration",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q146: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-20-sexual-reproduction-in-flowering-plants",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q147: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-21-human-reproduction",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q148: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-22-reproductive-health",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q149: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-23-principles-of-inheritance-and-variation",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q150: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-24-molecular-basis-of-inheritance",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q151: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-25-evolution",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q152: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-26-human-health-and-diseases",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q153: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-27-microbes-in-human-welfare",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q154: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-28-biotechnology-principles-and-processes",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q155: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "bio-29-biotechnology-and-its-applications",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q156: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "bio-30-organisms-and-populations",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q157: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "bio-31-ecosystem",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q158: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-32-biodiversity-and-its-conservation",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q159: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-01-units-and-measurements",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q160: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-02-motion-in-a-straight-line",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q161: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-03-motion-in-a-plane",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q162: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-04-laws-of-motion",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q163: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-05-work-energy-and-power",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q164: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-06-system-of-particles-and-rotational-motion",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q165: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-07-gravitation",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q166: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-08-mechanical-properties-of-solids",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q167: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-09-mechanical-properties-of-fluids",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q168: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-10-thermal-properties-of-matter",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q169: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-11-thermodynamics",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q170: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-12-kinetic-theory",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q171: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-13-oscillations",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q172: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-14-waves",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q173: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-15-electric-charges-and-fields",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q174: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-16-electrostatic-potential-and-capacitance",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q175: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-17-current-electricity",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q176: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-18-moving-charges-and-magnetism",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q177: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-19-magnetism-and-matter",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q178: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-20-electromagnetic-induction",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q179: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-21-alternating-current",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q180: Which of the following statements is correct?",
+      "options": [
+        "Statement A",
+        "Statement B",
+        "Statement C",
+        "Statement D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-22-electromagnetic-waves",
+      "dropped_or_multi_correct": false
+    }
+  ],
+  "marks": {
+    "correct": 4,
+    "wrong": -1,
+    "unattempted": 0
+  }
+}

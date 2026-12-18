@@ -1,0 +1,39 @@
+{
+  "id": "tpl_phy_kin_projectile_range",
+  "exam": "JEE_MAIN",
+  "examMask": 3,
+  "subject": "PHYSICS",
+  "chapterId": "phy-03-motion-in-a-plane",
+  "topicId": "kinematics",
+  "type": "NUM_INT",
+  "params": {
+    "u": {
+      "min": 10,
+      "max": 60,
+      "step": 10
+    },
+    "theta": {
+      "values": [
+        30,
+        37,
+        45,
+        53,
+        60
+      ]
+    }
+  },
+  "constraints": [
+    "u * sin(theta * pi / 180) > 0"
+  ],
+  "stem": "A projectile is launched at {{u}} m/s at {{theta}} degrees to the horizontal on level ground. Find its range in metres, rounded to the nearest metre (g = 10 m/s^2).",
+  "answer": "round(u * u * sin(2 * theta * pi / 180) / 10)",
+  "difficulty": "2 + floor(u / 40)",
+  "solution": [
+    "Range R = u^2 sin(2 theta) / g.",
+    "R = {{u}}^2 x sin(2 x {{theta}} deg) / 10 = {{answer}} m."
+  ],
+  "tags": [
+    "kinematics",
+    "projectile"
+  ]
+}

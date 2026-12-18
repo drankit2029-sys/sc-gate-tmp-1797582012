@@ -1,0 +1,48 @@
+{
+  "id": "tpl_phy_adv_incline_stop",
+  "exam": "JEE_ADV",
+  "examMask": 2,
+  "subject": "PHYSICS",
+  "chapterId": "phy-05-work-energy-and-power",
+  "topicId": "work-energy",
+  "type": "NUM_INT",
+  "params": {
+    "u": {
+      "values": [
+        8,
+        10,
+        12
+      ]
+    },
+    "theta": {
+      "values": [
+        30,
+        37
+      ]
+    },
+    "mu": {
+      "values": [
+        0.2,
+        0.3,
+        0.4
+      ]
+    }
+  },
+  "constraints": [
+    "u > 0",
+    "mu >= 0"
+  ],
+  "stem": "A block is given an initial speed of {{u}} m/s up a rough incline (angle {{theta}} degrees, coefficient of friction {{mu}}). Taking g = 10 m/s^2, find the distance in metres it travels before stopping, rounded to the nearest metre.",
+  "answer": "round(u^2 / (2 * 10 * (sin(theta * pi / 180) + mu * cos(theta * pi / 180))))",
+  "difficulty": "4 + (mu > 0.3)",
+  "solution": [
+    "Decelerating force: g(sin theta + mu cos theta) per unit mass.",
+    "d = u^2 / (2 g (sin theta + mu cos theta)).",
+    "d = {{u}}^2 / (20 x (sin {{theta}} + {{mu}} x cos {{theta}})) = {{answer}} m."
+  ],
+  "tags": [
+    "multi-step",
+    "friction",
+    "energy"
+  ]
+}

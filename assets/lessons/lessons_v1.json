@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "chapterId": "phy-01-units-and-measurements",
+      "title": "Units and Measurements",
+      "sections": [
+        {
+          "title": "Why units matter",
+          "body": "A measurement is a number times a unit. Writing 5 means nothing; 5 metres does. Every physical quantity is expressed in a unit system, and SI is the agreed base: length in metres, mass in kilograms, time in seconds, current in amperes, temperature in kelvin, amount in moles and luminous intensity in candela. Everything else (newton, joule, volt) is built from these seven.",
+          "formulas": [
+            "1 N = 1 kg·m/s²",
+            "1 J = 1 N·m = 1 kg·m²/s²"
+          ]
+        },
+        {
+          "title": "Dimensional analysis",
+          "body": "Each derived quantity has dimensions written as powers of M, L, T (and A, K, mol, cd). Dimensions check whether an equation can be right: both sides must match. They also convert units and predict the form of a relation up to a dimensionless constant.",
+          "formulas": [
+            "[velocity] = L T⁻¹",
+            "[force] = M L T⁻²",
+            "[energy] = M L² T⁻²"
+          ],
+          "example": "Check v² = u² + 2as. LHS: (L/T)² = L²T⁻². RHS: (L/T)² + (L/T²)(L) = L²T⁻² + L²T⁻². Dimensions agree, so the equation is plausible - dimensional analysis cannot see a wrong constant like 3 instead of 2."
+        },
+        {
+          "title": "Errors and significant figures",
+          "body": "Every instrument has a least count; the reading is uncertain by about half of it. For sums, absolute errors add. For products and powers, relative (fractional) errors add. Keep significant figures honest: a result cannot be more precise than its inputs.",
+          "formulas": [
+            "Δ(x + y) = Δx + Δy",
+            "Δ(x·y)/(x·y) = Δx/x + Δy/y",
+            "Δ(xⁿ)/(xⁿ) = n·Δx/x"
+          ],
+          "example": "A length 10.0 ± 0.1 cm and width 5.0 ± 0.1 cm give area 50 cm² with relative error 0.1/10 + 0.1/5 = 0.03, i.e. 50 ± 1.5 cm²."
+        }
+      ]
+    },
+    {
+      "chapterId": "phy-02-motion-in-a-straight-line",
+      "title": "Motion in a Straight Line",
+      "sections": [
+        {
+          "title": "Position, displacement and distance",
+          "body": "Position is where you are; displacement is the change of position (a vector: sign matters); distance is how much you actually travelled (never negative). Walking 3 m east then 3 m west gives distance 6 m and displacement 0 m.",
+          "formulas": [
+            "displacement = x_final − x_initial"
+          ]
+        },
+        {
+          "title": "Speed, velocity and acceleration",
+          "body": "Average velocity is displacement over time; average speed is distance over time. Instantaneous velocity is the slope of the position-time graph. Acceleration is the slope of the velocity-time graph - the second slope of position.",
+          "formulas": [
+            "v_avg = Δx/Δt",
+            "a_avg = Δv/Δt"
+          ],
+          "example": "From x(t) = 5t² (metres), v(t) = dx/dt = 10t and a = dv/dt = 10 m/s². At t = 2 s: x = 20 m, v = 20 m/s."
+        },
+        {
+          "title": "Equations for uniform acceleration",
+          "body": "When acceleration is constant, three equations relate u, v, a, s and t. Choose the one missing the quantity you do not know. Graphs give the same answers: area under v-t is displacement, slope is acceleration.",
+          "formulas": [
+            "v = u + a t",
+            "s = u t + ½ a t²",
+            "v² = u² + 2 a s"
+          ],
+          "example": "A car from rest reaches 20 m/s in 5 s: a = 4 m/s² and s = ½·4·25 = 50 m."
+        }
+      ]
+    },
+    {
+      "chapterId": "chem-01-some-basic-concepts-of-chemistry",
+      "title": "Some Basic Concepts of Chemistry",
+      "sections": [
+        {
+          "title": "Mole: counting by weighing",
+          "body": "Atoms are too small to count, so chemistry counts in moles. One mole is 6.022 × 10²³ particles (Avogadro's number), the amount whose mass in grams equals the atomic or molar mass. Mass alone is not amount: the molar mass converts between them.",
+          "formulas": [
+            "n = m / M",
+            "N = n · N_A"
+          ],
+          "example": "18 g of water (M = 18 g/mol) is 1 mol, i.e. 6.022 × 10²³ molecules - and 2 mol of hydrogen atoms."
+        },
+        {
+          "title": "Formulas and percentage composition",
+          "body": "An empirical formula is the simplest whole-number ratio of atoms; the molecular formula is a multiple of it. Percent composition by mass → mole ratio → empirical formula → divide molar mass by empirical-formula mass for the multiplier.",
+          "example": "A compound is 40% C, 6.7% H, 53.3% O by mass. In 100 g: 3.33 mol C, 6.7 mol H, 3.33 mol O → CH₂O. If M = 180 g/mol, the multiplier is 6 → C₆H₁₂O₆."
+        },
+        {
+          "title": "Stoichiometry and the limiting reagent",
+          "body": "A balanced equation gives mole ratios, not mass ratios. Convert masses to moles, find which reactant runs out first (the limiting reagent), and use its moles for the product. The other reactant is in excess.",
+          "formulas": [
+            "N₂ + 3 H₂ → 2 NH₃"
+          ],
+          "example": "28 g N₂ (1 mol) with 3 g H₂ (1.5 mol): H₂ needs 0.5 mol N₂ per 1.5 mol, so N₂ is in excess and H₂ limits; product = 1 mol NH₃ (17 g)."
+        }
+      ]
+    },
+    {
+      "chapterId": "bio-01-the-living-world",
+      "title": "The Living World",
+      "sections": [
+        {
+          "title": "What makes something living",
+          "body": "Living things share defining properties: they grow from inside, reproduce, respond to stimuli, metabolise, and are organised into cells. Growth alone is not enough - a crystal grows too, but by adding on the outside. Consciousness and self-replication separate the living from the non-living more sharply than size or motion."
+        },
+        {
+          "title": "Taxonomy is a hierarchy of names",
+          "body": "Classification arranges organisms by shared features into ranks: kingdom, phylum (division in plants), class, order, family, genus, species. A species is the lowest rank: a group that interbreeds. The ranks nest, so a family contains genera and a genus contains species - 'taxon' names any level.",
+          "example": "Human: Animalia - Chordata - Mammalia - Primates - Hominidae - Homo - H. sapiens. The scientific name is two words: the genus is capitalised, the species is not, both are italicised (Homo sapiens), and the author's name may follow."
+        },
+        {
+          "title": "Nomenclature and its tools",
+          "body": "Binomial nomenclature gives every species one agreed name, so 'crab' (a dozen unrelated things) becomes unambiguous. Names are governed by codes (ICZN for animals, ICN for plants). Museum specimens, herbaria, zoos and botanical gardens preserve the reference material; keys (dichotomous, two choices per step) identify a specimen to its name."
+        }
+      ]
+    },
+    {
+      "chapterId": "phy-04-laws-of-motion",
+      "title": "Laws of Motion",
+      "sections": [
+        {
+          "title": "Inertia and the first law",
+          "body": "A body keeps its state of rest or uniform velocity unless a net external force acts. This is not a special case of the second law - it defines the frames (inertial) in which the second law holds. Inertia is the resistance to change: mass is its measure. A passenger lurches forward when a bus brakes because the bus decelerates, not the passenger."
+        },
+        {
+          "title": "Force, mass and acceleration",
+          "body": "The net force equals the rate of change of momentum, F = dp/dt; for constant mass, F = ma. Forces are vectors: resolve along chosen axes and sum. Weight is mg (a force); mass is a property. The third law pairs forces between bodies - action and reaction act on different bodies, so they never cancel on one.",
+          "formulas": [
+            "F_net = dp/dt = m a",
+            "weight = m g",
+            "impulse = F Δt = Δp"
+          ],
+          "example": "A 2 kg block on a lift accelerating up at 2 m/s²: N - mg = ma, so N = 2(9.8 + 2) = 23.6 N. In free fall (a = -g) the normal force is zero."
+        },
+        {
+          "title": "Friction and constraints",
+          "body": "Static friction adjusts up to μsN to prevent slipping; once moving, kinetic friction is μkN, roughly constant. Pulleys and strings constrain motions: an inextensible string keeps the magnitudes of the connected accelerations equal.",
+          "formulas": [
+            "f_s ≤ μ_s N",
+            "f_k = μ_k N"
+          ],
+          "example": "Two blocks (m₁ on a table with μk, m₂ hanging) connected by a string: a = (m₂g - μk m₁g)/(m₁ + m₂), T = m₂(g - a)."
+        }
+      ]
+    },
+    {
+      "chapterId": "bio-08-cell-the-unit-of-life",
+      "title": "Cell: The Unit of Life",
+      "sections": [
+        {
+          "title": "The cell is the unit of life",
+          "body": "Cell theory (Schleiden, Schwann; Virchow added omnis cellula e cellula) says every organism is made of cells, the cell is the functional unit, and new cells come from existing cells. Viruses are the instructive exception: they have genetic material and can reproduce, but only inside a host cell, so they are not cells."
+        },
+        {
+          "title": "Prokaryote and eukaryote",
+          "body": "Prokaryotes (bacteria, archaea) have no nucleus and no membrane-bound organelles: genetic material is a nucleoid, and ribosomes are 70S. Eukaryotes (fungi, plants, animals, protists) keep DNA in a nucleus and compartmentalise work in organelles. The distinction is organisation, not size.",
+          "formulas": [
+            "prokaryote ribosome = 70S (50S + 30S)",
+            "eukaryote ribosome = 80S (60S + 40S)"
+          ]
+        },
+        {
+          "title": "Membrane and organelles",
+          "body": "The plasma membrane is a fluid mosaic: a phospholipid bilayer with embedded and peripheral proteins. It is selectively permeable, so the cell controls what crosses. Key organelles: mitochondria (aerobic respiration, own DNA), chloroplasts (photosynthesis, own DNA), the endoplasmic reticulum and Golgi (synthesis and shipping), lysosomes (digestion), ribosomes (protein synthesis, no membrane).",
+          "example": "Which is not membrane-bound? The ribosome: it is a ribonucleoprotein complex. Mitochondria, lysosomes and the Golgi all have membranes."
+        }
+      ]
+    },
+    {
+      "chapterId": "chem-02-structure-of-atom",
+      "title": "Structure of Atom",
+      "sections": [
+        {
+          "title": "Subatomic particles and early models",
+          "body": "Thomson's plum-pudding model was refuted by Rutherford's gold-foil experiment: most alpha particles pass through, but some deflect sharply, so positive charge and mass are concentrated in a tiny nucleus. Bohr then fixed the atom's stability by allowing only certain orbits, each with a definite energy."
+        },
+        {
+          "title": "Quantum numbers",
+          "body": "An electron in an atom is described by four quantum numbers: n (shell, energy), l (subshell shape, 0..n-1), m (orientation, -l..l) and spin. An orbital holds at most two electrons (Pauli exclusion), and electrons fill them by Aufbau order, Hund's rule and lowest energy.",
+          "formulas": [
+            "max electrons in shell n = 2 n^2",
+            "energy of a photon: E = h nu = h c / lambda"
+          ],
+          "example": "Phosphorus (Z = 15): 1s2 2s2 2p6 3s2 3p3 - three unpaired 3p electrons, so Hund keeps them in separate orbitals."
+        },
+        {
+          "title": "Spectra: reading the light",
+          "body": "When an electron drops from a higher to a lower level, the atom emits a photon with exactly the energy difference. Each element has a unique line spectrum - its fingerprint. Absorption is the reverse: a photon with the right energy lifts the electron and a dark line appears in the passed light."
+        }
+      ]
+    },
+    {
+      "chapterId": "bio-02-biological-classification",
+      "title": "Biological Classification",
+      "sections": [
+        {
+          "title": "Five kingdoms",
+          "body": "Whittaker's five kingdoms sort organisms by cell type, organisation and nutrition: Monera (prokaryotes), Protista (eukaryotes, mostly unicellular), Fungi (heterotrophs with chitin walls), Plantae (photosynthetic, cell walls) and Animalia (heterotrophs, no walls). Viruses, viroids and lichens sit outside, which shows the scheme is a working tool rather than a law of nature."
+        },
+        {
+          "title": "Bacteria and archaea",
+          "body": "Bacteria come in cocci, bacilli and spirilla shapes. Archaea differ at the molecular level (membrane lipids, RNA) and often live in extremes - halophiles, thermophiles, methanogens - which is why they are now often a separate domain from bacteria.",
+          "example": "A methane-producing organism in a swamp is a methanogenic archaeon; a nitrogen-fixing one in a root nodule is a bacterium."
+        },
+        {
+          "title": "Fungi, plants and animals",
+          "body": "Fungi are heterotrophs with chitin walls: saprophytes digest dead matter outside their bodies, parasites feed on hosts, and symbionts (lichens: fungus + alga) trade nutrients. Plants are the photosynthetic autotrophs; animals are the motile heterotrophs without a cell wall. The kingdom is the first branch of the hierarchy, not the whole classification."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "tpl_math_integral_param",
+  "exam": "JEE_ADV",
+  "examMask": 2,
+  "subject": "MATHEMATICS",
+  "chapterId": "math-21-integrals",
+  "topicId": "integrals",
+  "type": "NUM_DECIMAL",
+  "tolerance": 0.02,
+  "params": {
+    "a": {
+      "values": [
+        2,
+        3
+      ]
+    },
+    "b": {
+      "values": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "constraints": [
+    "a > 0"
+  ],
+  "stem": "Evaluate the definite integral of (x^2 + {{b}} x) from x = 0 to x = {{a}}. Give the answer to two decimal places.",
+  "answer": "round((a^3 / 3 + b * a^2 / 2) * 100) / 100",
+  "difficulty": "4 + (b == 3)",
+  "solution": [
+    "Antiderivative: x^3/3 + b x^2/2.",
+    "At x = {{a}}: {{a}}^3/3 + {{b}} x {{a}}^2/2 = {{answer}}."
+  ],
+  "tags": [
+    "multi-step",
+    "calculus"
+  ]
+}

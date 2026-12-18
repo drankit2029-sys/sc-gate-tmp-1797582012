@@ -1,0 +1,44 @@
+{
+  "id": "tpl_phy_neet_avg_force",
+  "exam": "NEET",
+  "examMask": 4,
+  "subject": "PHYSICS",
+  "chapterId": "phy-04-laws-of-motion",
+  "topicId": "laws-of-motion",
+  "type": "NUM_INT",
+  "params": {
+    "m": {
+      "values": [
+        2,
+        4,
+        5
+      ]
+    },
+    "v": {
+      "values": [
+        10,
+        20
+      ]
+    },
+    "t": {
+      "values": [
+        2,
+        5
+      ]
+    }
+  },
+  "constraints": [
+    "m * v / t == round(m * v / t)"
+  ],
+  "stem": "A body of mass {{m}} kg moving at {{v}} m/s is brought to rest in {{t}} seconds. Find the magnitude of the average force in newtons.",
+  "answer": "m * v / t",
+  "difficulty": "2 + (v >= 20) + (m >= 5)",
+  "solution": [
+    "Impulse = change in momentum = m v.",
+    "Average force = m v / t = {{m}} x {{v}} / {{t}} = {{answer}} N."
+  ],
+  "tags": [
+    "multi-step",
+    "impulse"
+  ]
+}

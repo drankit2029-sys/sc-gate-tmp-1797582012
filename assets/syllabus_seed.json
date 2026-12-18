@@ -1,0 +1,1652 @@
+{
+  "version": "1.0.0",
+  "source": "CBSE Senior Secondary (Classes XI-XII) syllabus 2025-26 for item titles (Physics, Chemistry, Biology, Mathematics); exam membership and unit mapping from the NMC NEET (UG) 2026 syllabus and the JEE (Main) 2027 Paper-1 syllabus.",
+  "generatedFrom": [
+    {
+      "file": "Physics_SrSec_2025-26.pdf",
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Physics_SrSec_2025-26.pdf",
+      "role": "CBSE Senior Secondary Physics 2025-26 — Physics chapter titles"
+    },
+    {
+      "file": "Chemistry_SrSec_2025-26.pdf",
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Chemistry_SrSec_2025-26.pdf",
+      "role": "CBSE Senior Secondary Chemistry 2025-26 — Chemistry unit-item titles"
+    },
+    {
+      "file": "Biology_SrSec_2025-26.pdf",
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Biology_SrSec_2025-26.pdf",
+      "role": "CBSE Senior Secondary Biology 2025-26 — Biology chapter titles"
+    },
+    {
+      "file": "Maths_SrSec_2025-26.pdf",
+      "url": "https://cbseacademic.nic.in/web_material/CurriculumMain26/SrSec/Maths_SrSec_2025-26.pdf",
+      "role": "CBSE Senior Secondary Mathematics 2025-26 — Mathematics topic titles"
+    },
+    {
+      "file": "202601081066816297.pdf",
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf",
+      "role": "NMC Syllabus for NEET (UG) 2026 — NEET unit mapping (Physics Units 1-20, Chemistry Units 1-20, Biology Units 1-10)"
+    },
+    {
+      "file": "20261024683680768.pdf",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+      "role": "Syllabus for JEE (Main) 2027 Paper 1 — JEE unit mapping (Mathematics Units 1-14, Physics Units 1-20, Chemistry Units 1-20; Paper-2A/2B repeats de-duplicated)"
+    }
+  ],
+  "counts": {
+    "total": 106,
+    "neet": 79,
+    "jee": 74,
+    "bySubject": {
+      "Physics": 28,
+      "Chemistry": 19,
+      "Biology": 32,
+      "Mathematics": 27
+    }
+  },
+  "items": [
+    {
+      "id": "phy-01-units-and-measurements",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Units and Measurements",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 1",
+        "JEE": "Physics Unit 1"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "phy-02-motion-in-a-straight-line",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Motion in a Straight Line",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 2",
+        "JEE": "Physics Unit 2"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "phy-03-motion-in-a-plane",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Motion in a Plane",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 2",
+        "JEE": "Physics Unit 2"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "phy-04-laws-of-motion",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Laws of Motion",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 3",
+        "JEE": "Physics Unit 3"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "phy-05-work-energy-and-power",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Work, Energy and Power",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 4",
+        "JEE": "Physics Unit 4"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "phy-06-system-of-particles-and-rotational-motion",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "System of Particles and Rotational Motion",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 5",
+        "JEE": "Physics Unit 5"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "phy-07-gravitation",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Gravitation",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 6",
+        "JEE": "Physics Unit 6"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "phy-08-mechanical-properties-of-solids",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Mechanical Properties of Solids",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 7",
+        "JEE": "Physics Unit 7"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "phy-09-mechanical-properties-of-fluids",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Mechanical Properties of Fluids",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 7",
+        "JEE": "Physics Unit 7"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "phy-10-thermal-properties-of-matter",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Thermal Properties of Matter",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 7",
+        "JEE": "Physics Unit 7"
+      },
+      "classLevel": "XI",
+      "note": "Heat/expansion part; secondary mapping to Physics Unit 8 (thermal equilibrium) per mapping table in 14-synthesis §1b."
+    },
+    {
+      "id": "phy-11-thermodynamics",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Thermodynamics",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 8",
+        "JEE": "Physics Unit 8"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "phy-12-kinetic-theory",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Kinetic Theory",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 9",
+        "JEE": "Physics Unit 9"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "phy-13-oscillations",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Oscillations",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 10",
+        "JEE": "Physics Unit 10"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "phy-14-waves",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Waves",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 10",
+        "JEE": "Physics Unit 10"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "phy-15-electric-charges-and-fields",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Electric Charges and Fields",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 11",
+        "JEE": "Physics Unit 11"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "phy-16-electrostatic-potential-and-capacitance",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Electrostatic Potential and Capacitance",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 11",
+        "JEE": "Physics Unit 11"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "phy-17-current-electricity",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Current Electricity",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 12",
+        "JEE": "Physics Unit 12"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "phy-18-moving-charges-and-magnetism",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Moving Charges and Magnetism",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 13",
+        "JEE": "Physics Unit 13"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "phy-19-magnetism-and-matter",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Magnetism and Matter",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 13",
+        "JEE": "Physics Unit 13"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "phy-20-electromagnetic-induction",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Electromagnetic Induction",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 14",
+        "JEE": "Physics Unit 14"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "phy-21-alternating-current",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Alternating Current",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 14",
+        "JEE": "Physics Unit 14"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "phy-22-electromagnetic-waves",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Electromagnetic Waves",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 15",
+        "JEE": "Physics Unit 15"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "phy-23-ray-optics-and-optical-instruments",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Ray Optics and Optical Instruments",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 16",
+        "JEE": "Physics Unit 16"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "phy-24-wave-optics",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Wave Optics",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 16",
+        "JEE": "Physics Unit 16"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "phy-25-dual-nature-of-radiation-and-matter",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Dual Nature of Radiation and Matter",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 17",
+        "JEE": "Physics Unit 17"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "phy-26-atoms",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Atoms",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 18",
+        "JEE": "Physics Unit 18"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "phy-27-nuclei",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Nuclei",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 18",
+        "JEE": "Physics Unit 18"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "phy-28-semiconductor-electronics-materials-devices-and-simple-circuits",
+      "subject": "Physics",
+      "kind": "chapter",
+      "title": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 19",
+        "JEE": "Physics Unit 19"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "chem-01-some-basic-concepts-of-chemistry",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Some Basic Concepts of Chemistry",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 1",
+        "JEE": "Chemistry Unit 1"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "chem-02-structure-of-atom",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Structure of Atom",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 2",
+        "JEE": "Chemistry Unit 2"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "chem-03-classification-of-elements-and-periodicity-in-properties",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Classification of Elements and Periodicity in Properties",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 9",
+        "JEE": "Chemistry Unit 9"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "chem-04-chemical-bonding-and-molecular-structure",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Chemical Bonding and Molecular Structure",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 3",
+        "JEE": "Chemistry Unit 3"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "chem-05-chemical-thermodynamics",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Chemical Thermodynamics",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 4",
+        "JEE": "Chemistry Unit 4"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "chem-06-equilibrium",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Equilibrium",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 6",
+        "JEE": "Chemistry Unit 6"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "chem-07-redox-reactions",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Redox Reactions",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 7",
+        "JEE": "Chemistry Unit 7"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "chem-08-organic-chemistry-some-basic-principles-and-techniques",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Organic Chemistry – Some Basic Principles and Techniques",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 14",
+        "JEE": "Chemistry Unit 14"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "chem-09-hydrocarbons",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Hydrocarbons",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 15",
+        "JEE": "Chemistry Unit 15"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "chem-10-solutions",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Solutions",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 5",
+        "JEE": "Chemistry Unit 5"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "chem-11-electrochemistry",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Electrochemistry",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 7",
+        "JEE": "Chemistry Unit 7"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "chem-12-chemical-kinetics",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Chemical Kinetics",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 8",
+        "JEE": "Chemistry Unit 8"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "chem-13-d-and-f-block-elements",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "d and f Block Elements",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 11",
+        "JEE": "Chemistry Unit 11"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "chem-14-coordination-compounds",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Coordination Compounds",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 12",
+        "JEE": "Chemistry Unit 12"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "chem-15-haloalkanes-and-haloarenes",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Haloalkanes and Haloarenes",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 16",
+        "JEE": "Chemistry Unit 16"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "chem-16-alcohols-phenols-and-ethers",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Alcohols, Phenols and Ethers",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 17",
+        "JEE": "Chemistry Unit 17"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "chem-17-aldehydes-ketones-and-carboxylic-acids",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Aldehydes, Ketones and Carboxylic Acids",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 17",
+        "JEE": "Chemistry Unit 17"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "chem-18-amines",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Amines",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 18",
+        "JEE": "Chemistry Unit 18"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "chem-19-biomolecules",
+      "subject": "Chemistry",
+      "kind": "unit-item",
+      "title": "Biomolecules",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 19",
+        "JEE": "Chemistry Unit 19"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "bio-01-the-living-world",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "The Living World",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 1"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-02-biological-classification",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Biological Classification",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 1"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-03-plant-kingdom",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Plant Kingdom",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 1"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-04-animal-kingdom",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Animal Kingdom",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 1"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-05-morphology-of-flowering-plants",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Morphology of Flowering Plants",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 2"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-06-anatomy-of-flowering-plants",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Anatomy of Flowering Plants",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 2"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-07-structural-organisation-in-animals",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Structural Organisation in Animals",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 2"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-08-cell-the-unit-of-life",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Cell-The Unit of Life",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 3"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-09-biomolecules",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Biomolecules",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 3"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-10-cell-cycle-and-cell-division",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Cell Cycle and Cell Division",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 3"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-11-photosynthesis-in-higher-plants",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Photosynthesis in Higher Plants",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 4"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-12-respiration-in-plants",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Respiration in Plants",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 4"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-13-plant-growth-and-development",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Plant - Growth and Development",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 4"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-14-breathing-and-exchange-of-gases",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Breathing and Exchange of Gases",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 5"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-15-body-fluids-and-circulation",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Body Fluids and Circulation",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 5"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-16-excretory-products-and-their-elimination",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Excretory Products and their Elimination",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 5"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-17-locomotion-and-movement",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Locomotion and Movement",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 5"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-18-neural-control-and-coordination",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Neural Control and Coordination",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 5"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-19-chemical-coordination-and-integration",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Chemical Coordination and Integration",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 5"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "bio-20-sexual-reproduction-in-flowering-plants",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Sexual Reproduction in Flowering Plants",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 6"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "bio-21-human-reproduction",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Human Reproduction",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 6"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "bio-22-reproductive-health",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Reproductive Health",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 6"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "bio-23-principles-of-inheritance-and-variation",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Principles of Inheritance and Variation",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 7"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "bio-24-molecular-basis-of-inheritance",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Molecular Basis of Inheritance",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 7"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "bio-25-evolution",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Evolution",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 7"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "bio-26-human-health-and-diseases",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Human Health and Diseases",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 8"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "bio-27-microbes-in-human-welfare",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Microbes in Human Welfare",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 8"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "bio-28-biotechnology-principles-and-processes",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Biotechnology - Principles and Processes",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 9"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "bio-29-biotechnology-and-its-applications",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Biotechnology and its Applications",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 9"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "bio-30-organisms-and-populations",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Organisms and Populations",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 10"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "bio-31-ecosystem",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Ecosystem",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 10"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "bio-32-biodiversity-and-its-conservation",
+      "subject": "Biology",
+      "kind": "chapter",
+      "title": "Biodiversity and its Conservation",
+      "exams": [
+        "NEET"
+      ],
+      "unitRef": {
+        "NEET": "Biology Unit 10"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "math-01-sets",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Sets",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 1"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "math-02-relations-and-functions",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Relations & Functions",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 1"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "math-03-trigonometric-functions",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Trigonometric Functions",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 14"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "math-04-complex-numbers-and-quadratic-equations",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Complex Numbers and Quadratic Equations",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 2"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "math-05-linear-inequalities",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Linear Inequalities",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {},
+      "classLevel": "XI",
+      "note": "No JEE (Main) Paper-1 unit in the JEE syllabus PDF unit list; seeded topic shown at topic level and excluded from JEE unit rollup. Counted in the JEE subject subset (Mathematics) per 02 §3.2 subject arithmetic (28+19+27=74)."
+    },
+    {
+      "id": "math-06-permutations-and-combinations",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Permutations and Combinations",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 4"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "math-07-binomial-theorem",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Binomial Theorem",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 5"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "math-08-sequence-and-series",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Sequence and Series",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 6"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "math-09-straight-lines",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Straight Lines",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 10"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "math-10-conic-sections",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Conic Sections",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 10"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "math-11-introduction-to-three-dimensional-geometry",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Introduction to Three-dimensional Geometry",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 11"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "math-12-limits-and-derivatives",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Limits and Derivatives",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 7"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "math-13-statistics",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Statistics",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 13"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "math-14-probability",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Probability",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 13"
+      },
+      "classLevel": "XI"
+    },
+    {
+      "id": "math-15-relations-and-functions",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Relations and Functions",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 1"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "math-16-inverse-trigonometric-functions",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Inverse Trigonometric Functions",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 14"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "math-17-matrices",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Matrices",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 3"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "math-18-determinants",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Determinants",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 3"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "math-19-continuity-and-differentiability",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Continuity and Differentiability",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 7"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "math-20-applications-of-derivatives",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Applications of Derivatives",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 7"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "math-21-integrals",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Integrals",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 8"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "math-22-application-of-the-integrals",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Application of the Integrals",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 8"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "math-23-differential-equations",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Differential Equations",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 9"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "math-24-vectors",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Vectors",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 12"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "math-25-three-dimensional-geometry",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Three-dimensional Geometry",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 11"
+      },
+      "classLevel": "XII"
+    },
+    {
+      "id": "math-26-linear-programming",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Linear Programming",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {},
+      "classLevel": "XII",
+      "note": "No JEE (Main) Paper-1 unit in the JEE syllabus PDF unit list; seeded topic shown at topic level and excluded from JEE unit rollup. Counted in the JEE subject subset (Mathematics) per 02 §3.2 subject arithmetic (28+19+27=74)."
+    },
+    {
+      "id": "math-27-probability",
+      "subject": "Mathematics",
+      "kind": "topic",
+      "title": "Probability",
+      "exams": [
+        "JEE"
+      ],
+      "unitRef": {
+        "JEE": "Mathematics Unit 13"
+      },
+      "classLevel": "XII"
+    }
+  ],
+  "tags": [
+    {
+      "id": "tag:practical-chemistry",
+      "title": "Principles Related to Practical Chemistry",
+      "subject": "Chemistry",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 20",
+        "JEE": "Chemistry Unit 20"
+      },
+      "reason": "NEET/JEE Chemistry Unit 20. In CBSE Chemistry 2025-26 this content appears only under Practicals, so it is tag-only: no progress surface and no item-count entry."
+    },
+    {
+      "id": "tag:physics-experimental-skills",
+      "title": "Experimental Skills",
+      "subject": "Physics",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Physics Unit 20",
+        "JEE": "Physics Unit 20"
+      },
+      "reason": "NEET/JEE Physics Unit 20 has no seeded textbook chapter; tag-only, no progress surface and no item-count entry."
+    },
+    {
+      "id": "tag:p-block-elements",
+      "title": "p-Block Elements",
+      "subject": "Chemistry",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 10",
+        "JEE": "Chemistry Unit 10"
+      },
+      "appliesToItemId": "chem-03-classification-of-elements-and-periodicity-in-properties",
+      "reason": "NEET/JEE Chemistry Unit 10; secondary tag on Classification of Elements and Periodicity in Properties. No seeded item and no progress surface of its own."
+    },
+    {
+      "id": "tag:purification-and-characterisation-of-organic-compounds",
+      "title": "Purification and Characterisation of Organic Compounds",
+      "subject": "Chemistry",
+      "exams": [
+        "NEET",
+        "JEE"
+      ],
+      "unitRef": {
+        "NEET": "Chemistry Unit 13",
+        "JEE": "Chemistry Unit 13"
+      },
+      "appliesToItemId": "chem-08-organic-chemistry-some-basic-principles-and-techniques",
+      "reason": "NEET/JEE Chemistry Unit 13; secondary tag on Organic Chemistry – Some Basic Principles and Techniques (seeded under exam Unit 14). No seeded item and no progress surface of its own."
+    }
+  ],
+  "quarantined": [
+    {
+      "id": "quarantined-gaseous-state",
+      "title": "Gaseous State",
+      "subject": "Chemistry",
+      "reason": "Legacy chapter absent from the summative enumeration; CBSE Chemistry Class XI lists The Gaseous State only in its formative-only note, not among the 9 summative units.",
+      "sourceLabel": "inferred/blog-dataset (ExamSide)"
+    },
+    {
+      "id": "quarantined-solid-state",
+      "title": "Solid State",
+      "subject": "Chemistry",
+      "reason": "Legacy chapter absent from CBSE Chemistry 2025-26 summative units (XI Units 1-9, XII Units 1-10) and not a standalone NEET/JEE Chemistry unit.",
+      "sourceLabel": "inferred/blog-dataset (ExamSide)"
+    },
+    {
+      "id": "quarantined-surface-chemistry",
+      "title": "Surface Chemistry",
+      "subject": "Chemistry",
+      "reason": "Legacy theory chapter absent from the CBSE summative enumeration; surface-chemistry experiments appear only in the CBSE Class XII Practical syllabus.",
+      "sourceLabel": "inferred/blog-dataset (ExamSide)"
+    },
+    {
+      "id": "quarantined-s-block-standalone",
+      "title": "s-Block standalone",
+      "subject": "Chemistry",
+      "reason": "Standalone s-Block chapter deleted; CBSE Class XI lists s & p Block Elements only as formative-only content, and no standalone s-Block item is among the 19 summative unit-items.",
+      "sourceLabel": "inferred/blog-dataset (ExamSide)"
+    },
+    {
+      "id": "quarantined-hydrogen",
+      "title": "Hydrogen",
+      "subject": "Chemistry",
+      "reason": "Legacy chapter absent from the CBSE summative enumeration and not a standalone NEET/JEE Chemistry unit.",
+      "sourceLabel": "inferred/blog-dataset (ExamSide)"
+    },
+    {
+      "id": "quarantined-transport-in-plants",
+      "title": "Transport in Plants",
+      "subject": "Biology",
+      "reason": "Legacy Class XI chapter absent from CBSE Biology 2025-26 summative chapters (XI Chapters 1-19); NMC Biology Unit 4 (Plant Physiology) covers photosynthesis, respiration in plants, and plant growth and development only.",
+      "sourceLabel": "inferred/blog-dataset (ExamSide)"
+    },
+    {
+      "id": "quarantined-mineral-nutrition",
+      "title": "Mineral Nutrition",
+      "subject": "Biology",
+      "reason": "Legacy Class XI chapter absent from CBSE Biology 2025-26 summative chapters (XI Chapters 1-19) and from NMC Biology Unit 4 (Plant Physiology).",
+      "sourceLabel": "inferred/blog-dataset (ExamSide)"
+    },
+    {
+      "id": "quarantined-digestion-and-absorption",
+      "title": "Digestion and Absorption",
+      "subject": "Biology",
+      "reason": "In CBSE Biology 2025-26 Class XI this appears only in the formative-only note after Chapter 19 (refer to CBSE Reading Material), not as a summative chapter; it is not a seeded chapter under NMC Biology Unit 5 (Human Physiology).",
+      "sourceLabel": "inferred/blog-dataset (ExamSide)"
+    },
+    {
+      "id": "quarantined-environmental-issues",
+      "title": "Environmental Issues",
+      "subject": "Biology",
+      "reason": "Legacy chapter absent from the CBSE summative enumeration; current ecology content is seeded as Organisms and Populations, Ecosystem, and Biodiversity and its Conservation.",
+      "sourceLabel": "inferred/blog-dataset (ExamSide)"
+    },
+    {
+      "id": "quarantined-mathematical-induction",
+      "title": "Mathematical Induction",
+      "subject": "Mathematics",
+      "reason": "CBSE Mathematics Class XI lists Principle of Mathematical Induction only in the formative-only topics table; it is not one of the 27 summative topics and is out-of-syllabus for JEE (Main) Paper 1.",
+      "sourceLabel": "CBSE formative-only; ExamSide out-of-syllabus for JEE"
+    }
+  ]
+}

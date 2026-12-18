@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "decks": [
+    {
+      "id": "physics-core",
+      "title": "Physics core formulas",
+      "subject": "PHYSICS",
+      "cards": [
+        {
+          "front": "Newton's second law (net force)",
+          "back": "F_net = ma: the net force equals mass times acceleration.",
+          "chapterId": "phy-04-laws-of-motion",
+          "tags": ["formula", "mechanics"]
+        },
+        {
+          "front": "Work-energy theorem",
+          "back": "The net work done on a body equals its change in kinetic energy: W_net = ΔK.",
+          "chapterId": "phy-05-work-energy-and-power",
+          "tags": ["formula", "mechanics"]
+        },
+        {
+          "front": "Moment of inertia of a solid sphere about a diameter",
+          "back": "I = (2/5)MR².",
+          "chapterId": "phy-06-system-of-particles-and-rotational-motion",
+          "tags": ["formula", "rotational"]
+        },
+        {
+          "front": "Escape speed from Earth",
+          "back": "v_escape = sqrt(2GM/R) ≈ 11.2 km/s (ignoring air resistance and Earth's rotation).",
+          "chapterId": "phy-07-gravitation",
+          "tags": ["formula", "gravitation"]
+        },
+        {
+          "front": "Period of a mass-spring oscillator",
+          "back": "T = 2π sqrt(m/k).",
+          "chapterId": "phy-13-oscillations",
+          "tags": ["formula", "shm"]
+        },
+        {
+          "front": "Energy stored in a capacitor",
+          "back": "U = ½CV² = Q²/(2C).",
+          "chapterId": "phy-16-electrostatic-potential-and-capacitance",
+          "tags": ["formula", "electrostatics"]
+        },
+        {
+          "front": "Thin lens equation (Cartesian sign convention)",
+          "back": "1/v - 1/u = 1/f.",
+          "chapterId": "phy-23-ray-optics-and-optical-instruments",
+          "tags": ["formula", "optics"]
+        },
+        {
+          "front": "Photoelectric maximum kinetic energy",
+          "back": "K_max = hf - φ, where φ is the work function and f the light frequency.",
+          "chapterId": "phy-25-dual-nature-of-radiation-and-matter",
+          "tags": ["formula", "modern"]
+        }
+      ]
+    },
+    {
+      "id": "chemistry-core",
+      "title": "Chemistry core formulas",
+      "subject": "CHEMISTRY",
+      "cards": [
+        {
+          "front": "Moles from mass",
+          "back": "n = m/M. One mole contains 6.022×10²³ particles.",
+          "chapterId": "chem-01-some-basic-concepts-of-chemistry",
+          "tags": ["formula", "mole"]
+        },
+        {
+          "front": "Bond order from molecular orbitals",
+          "back": "Bond order = (bonding electrons − antibonding electrons) / 2.",
+          "chapterId": "chem-04-chemical-bonding-and-molecular-structure",
+          "tags": ["formula", "bonding"]
+        },
+        {
+          "front": "Gibbs energy and spontaneity",
+          "back": "ΔG = ΔH − TΔS; a process is spontaneous at constant T and p when ΔG < 0.",
+          "chapterId": "chem-05-chemical-thermodynamics",
+          "tags": ["formula", "thermodynamics"]
+        },
+        {
+          "front": "pH",
+          "back": "pH = −log10[H⁺] (for dilute aqueous solutions at 25 °C).",
+          "chapterId": "chem-06-equilibrium",
+          "tags": ["formula", "equilibrium"]
+        },
+        {
+          "front": "Relation between Kp and Kc",
+          "back": "Kp = Kc(RT)^Δn(gas), where Δn(gas) is the change in moles of gas.",
+          "chapterId": "chem-06-equilibrium",
+          "tags": ["formula", "equilibrium"]
+        },
+        {
+          "front": "Molarity",
+          "back": "Moles of solute per litre of solution (mol/L).",
+          "chapterId": "chem-10-solutions",
+          "tags": ["definition", "solutions"]
+        },
+        {
+          "front": "Nernst equation at 298 K",
+          "back": "E = E° − (0.0592/n) log10 Q.",
+          "chapterId": "chem-11-electrochemistry",
+          "tags": ["formula", "electrochemistry"]
+        },
+        {
+          "front": "Half-life of a first-order reaction",
+          "back": "t½ = ln 2 / k, independent of the initial concentration.",
+          "chapterId": "chem-12-chemical-kinetics",
+          "tags": ["formula", "kinetics"]
+        }
+      ]
+    },
+    {
+      "id": "botany-core",
+      "title": "Botany core facts",
+      "subject": "BOTANY",
+      "cards": [
+        {
+          "front": "Where does the Calvin cycle run?",
+          "back": "In the stroma of the chloroplast; the light reactions run on the thylakoid membranes.",
+          "chapterId": "bio-11-photosynthesis-in-higher-plants",
+          "tags": ["definition", "photosynthesis"]
+        },
+        {
+          "front": "First stable product of C4 photosynthesis",
+          "back": "Oxaloacetate (a 4-carbon acid), formed in the mesophyll cells.",
+          "chapterId": "bio-11-photosynthesis-in-higher-plants",
+          "tags": ["definition", "photosynthesis"]
+        },
+        {
+          "front": "Net ATP from glycolysis",
+          "back": "2 ATP and 2 NADH per glucose (4 ATP made, 2 used).",
+          "chapterId": "bio-12-respiration-in-plants",
+          "tags": ["definition", "respiration"]
+        },
+        {
+          "front": "Vernalization",
+          "back": "A cold treatment that promotes flowering in some plants.",
+          "chapterId": "bio-13-plant-growth-and-development",
+          "tags": ["definition", "development"]
+        },
+        {
+          "front": "What separates in meiosis I?",
+          "back": "Homologous chromosomes (the reduction division); sister chromatids separate in meiosis II.",
+          "chapterId": "bio-10-cell-cycle-and-cell-division",
+          "tags": ["definition", "cell-cycle"]
+        },
+        {
+          "front": "DNA base pairing",
+          "back": "A pairs with T and G pairs with C; in RNA, A pairs with U.",
+          "chapterId": "bio-24-molecular-basis-of-inheritance",
+          "tags": ["definition", "molecular"]
+        },
+        {
+          "front": "What does a test cross reveal?",
+          "back": "The genotype of an unknown dominant individual, by crossing it with the homozygous recessive.",
+          "chapterId": "bio-23-principles-of-inheritance-and-variation",
+          "tags": ["definition", "genetics"]
+        },
+        {
+          "front": "Mitochondria: main roles",
+          "back": "Aerobic respiration: Krebs cycle in the matrix, oxidative phosphorylation on the inner membrane.",
+          "chapterId": "bio-08-cell-the-unit-of-life",
+          "tags": ["definition", "cell"]
+        }
+      ]
+    },
+    {
+      "id": "zoology-core",
+      "title": "Zoology core facts",
+      "subject": "ZOOLOGY",
+      "cards": [
+        {
+          "front": "Bohr effect",
+          "back": "Higher CO2 / lower pH shifts the O2 dissociation curve right, so tissues release more O2.",
+          "chapterId": "bio-14-breathing-and-exchange-of-gases",
+          "tags": ["definition", "physiology"]
+        },
+        {
+          "front": "Cardiac output",
+          "back": "Heart rate × stroke volume (≈ 70 beats/min × 70 mL ≈ 5 L/min at rest).",
+          "chapterId": "bio-15-body-fluids-and-circulation",
+          "tags": ["formula", "physiology"]
+        },
+        {
+          "front": "What does ADH do?",
+          "back": "Increases water reabsorption in the distal tubule and collecting duct, concentrating urine.",
+          "chapterId": "bio-16-excretory-products-and-their-elimination",
+          "tags": ["definition", "excretion"]
+        },
+        {
+          "front": "Insulin: source and effect",
+          "back": "Beta cells of the islets of Langerhans; it lowers blood glucose.",
+          "chapterId": "bio-19-chemical-coordination-and-integration",
+          "tags": ["definition", "hormones"]
+        },
+        {
+          "front": "Glomerular filtration rate",
+          "back": "About 125 mL/min (≈ 180 L/day) in a healthy adult.",
+          "chapterId": "bio-16-excretory-products-and-their-elimination",
+          "tags": ["number", "excretion"]
+        },
+        {
+          "front": "Where are a sperm's mitochondria concentrated?",
+          "back": "In the midpiece, supplying energy for the tail.",
+          "chapterId": "bio-21-human-reproduction",
+          "tags": ["definition", "reproduction"]
+        },
+        {
+          "front": "Most abundant antibody in blood",
+          "back": "IgG; it also crosses the placenta.",
+          "chapterId": "bio-26-human-health-and-diseases",
+          "tags": ["definition", "immunity"]
+        },
+        {
+          "front": "Resting membrane potential: main maintainer",
+          "back": "The Na⁺/K⁺ pump (3 Na⁺ out, 2 K⁺ in) plus K⁺ leak channels.",
+          "chapterId": "bio-18-neural-control-and-coordination",
+          "tags": ["definition", "neuro"]
+        }
+      ]
+    },
+    {
+      "id": "jee-maths-core",
+      "title": "Maths core formulas",
+      "subject": "MATHEMATICS",
+      "cards": [
+        {
+          "front": "Quadratic formula",
+          "back": "x = (−b ± sqrt(b² − 4ac)) / 2a for ax² + bx + c = 0.",
+          "chapterId": "math-04-complex-numbers-and-quadratic-equations",
+          "tags": ["formula", "algebra"]
+        },
+        {
+          "front": "Sum of the first n natural numbers",
+          "back": "n(n + 1)/2.",
+          "chapterId": "math-08-sequence-and-series",
+          "tags": ["formula", "algebra"]
+        },
+        {
+          "front": "Integral of 1/x",
+          "back": "ln|x| + C (for x ≠ 0).",
+          "chapterId": "math-21-integrals",
+          "tags": ["formula", "calculus"]
+        },
+        {
+          "front": "Derivative of sin x",
+          "back": "cos x.",
+          "chapterId": "math-19-continuity-and-differentiability",
+          "tags": ["formula", "calculus"]
+        },
+        {
+          "front": "Distance from a point to a line",
+          "back": "|Ax0 + By0 + C| / sqrt(A² + B²) for the line Ax + By + C = 0.",
+          "chapterId": "math-09-straight-lines",
+          "tags": ["formula", "coordinate"]
+        },
+        {
+          "front": "Dot product",
+          "back": "a·b = |a||b| cos θ = a1b1 + a2b2 + a3b3.",
+          "chapterId": "math-24-vectors",
+          "tags": ["formula", "vectors"]
+        },
+        {
+          "front": "Probability of the complement",
+          "back": "P(A') = 1 − P(A).",
+          "chapterId": "math-14-probability",
+          "tags": ["formula", "probability"]
+        },
+        {
+          "front": "nCr",
+          "back": "nCr = n! / (r!(n − r)!).",
+          "chapterId": "math-06-permutations-and-combinations",
+          "tags": ["formula", "combinatorics"]
+        }
+      ]
+    }
+  ]
+}

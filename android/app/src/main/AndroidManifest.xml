@@ -1,0 +1,153 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Mistake capture: photograph a mistake into the Vault. The camera is
+         optional so the app still installs on devices without one (gallery,
+         import and quick-log remain available). -->
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <!-- Used by ads (AdMob/UMP consent) and Google Play billing, and by
+         nothing else. The offline core (vault, review, attempts, progress,
+         backup) works with no network, so do not gate core features on this
+         permission being granted at runtime. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <!-- Focus blocker (lib/feature/blocker, M7a). All four are special access
+         or foreground-service permissions, not runtime dialogs:
+         - PACKAGE_USAGE_STATS: read UsageEvents to know the foreground package.
+           Declared intent only; the student grants it in Settings.
+         - SYSTEM_ALERT_WINDOW: draw the TYPE_APPLICATION_OVERLAY block screen.
+         - FOREGROUND_SERVICE + FOREGROUND_SERVICE_SPECIAL_USE: run the blocker
+           as a specialUse foreground service (Android 14+ requires the type).
+         - POST_NOTIFICATIONS: the persistent notification carries the Stop
+           action; without it Android 13+ hides it from the shade. It is
+           requested when a block starts. -->
+    <uses-permission
+        android:name="android.permission.PACKAGE_USAGE_STATS"
+        tools:ignore="ProtectedPermissions"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+
+    <!-- Reminders (M8a). RECEIVE_BOOT_COMPLETED lets
+         flutter_local_notifications reschedule pending reminders after a
+         reboot. SCHEDULE_EXACT_ALARM is deliberately NOT requested: the
+         reminder is hour-level, inexact delivery is fine, and the special
+         access would be one more scary system prompt. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <!-- camera_android_camerax merges RECORD_AUDIO (we never record audio:
+         capture passes enableAudio:false) and legacy WRITE/READ_EXTERNAL_STORAGE
+         (images and backups stay in app-private storage or go through SAF,
+         which needs no permission; the merger implies READ from WRITE). Remove
+         all three so the store declaration and runtime prompts match what the
+         app can actually do - a merged manifest is what Play reads. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" tools:node="remove"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" tools:node="remove"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" tools:node="remove"/>
+    <!-- The same plugin merges android.hardware.camera.any as required=true,
+         which would hide the app from camera-less devices despite the
+         optional camera above. -->
+    <uses-feature
+        android:name="android.hardware.camera.any"
+        android:required="false"
+        tools:node="replace"/>
+    <!-- The app has its own in-app backup/export. Platform Auto Backup and
+         device-to-device transfer would duplicate (and could conflict with)
+         that copy, and would move the Drift database, capture images and
+         blocker prefs off device outside the user's control. Disable both;
+         data_extraction_rules.xml is the explicit Android 12+ exclusion and
+         allowBackup=false covers every older release. -->
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:label="Study Companion"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher">
+        <!-- AdMob application id. This is Google's TEST app id; swap it for the
+             production AdMob app id (ca-app-pub-...~...) before release. The
+             matching banner unit id is set with the dart-define
+             ADMOB_BANNER_ID=... -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-3940256099942544~3347511713"/>
+        <!-- image_cropper launches UCropActivity; without this declaration
+             every capture failed with ActivityNotFoundException on Android
+             (round 27 panel). Required by image_cropper's README. -->
+        <activity
+            android:name="com.yalantis.ucrop.UCropActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <!-- Specifies an Android theme to apply to this Activity as soon as
+                 the Android process has started. This theme is visible to the user
+                 while the Flutter UI initializes. After that, this theme continues
+                 to determine the Window background behind the Flutter UI. -->
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <!-- Focus blocker. specialUse requires the free-form subtype property
+             below; Play Console reviews its justification alongside the demo
+             video.
+             https://developer.android.com/develop/background-work/services/fg-service-types -->
+        <service
+            android:name=".blocker.BlockerService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="study_focus_blocker: covers distracting apps with a user-visible overlay while a study focus session runs, with a Stop action in the persistent notification" />
+        </service>
+
+        <!-- Reminders (M8a). Show scheduled notifications and restore them
+             after a reboot or an app update. -->
+        <receiver android:exported="false" android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationReceiver" />
+        <receiver android:exported="false" android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationBootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON"/>
+            </intent-filter>
+        </receiver>
+
+        <!-- Don't delete the meta-data below.
+             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+    </application>
+    <!-- Required to query activities that can process text, see:
+         https://developer.android.com/training/package-visibility and
+         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+
+         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <!-- Focus blocker app picker: lets queryIntentActivities see installed
+             apps that have a launcher entry. Scoped to MAIN/LAUNCHER rather
+             than the broad QUERY_ALL_PACKAGES permission.
+             https://developer.android.com/training/package-visibility/declaring#intent-filter-signature -->
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.LAUNCHER"/>
+        </intent>
+    </queries>
+</manifest>

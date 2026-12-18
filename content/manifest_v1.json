@@ -1,0 +1,34 @@
+{
+  "pack_id": "generated_v1",
+  "templates": 8,
+  "variants": 200,
+  "by_exam": {
+    "JEE_ADV": 52,
+    "JEE_MAIN": 103,
+    "NEET": 45
+  },
+  "by_subject": {
+    "BOTANY": 6,
+    "CHEMISTRY": 34,
+    "MATHEMATICS": 22,
+    "PHYSICS": 138
+  },
+  "by_type": {
+    "MCQ_SINGLE": 6,
+    "NUM_DECIMAL": 43,
+    "NUM_INT": 151
+  },
+  "by_difficulty": {
+    "D1": 1,
+    "D2": 33,
+    "D3": 70,
+    "D4": 80,
+    "D5": 16
+  },
+  "skipped": {
+    "constraint": 4,
+    "invalid": 2,
+    "duplicate": 0
+  },
+  "errors": []
+}

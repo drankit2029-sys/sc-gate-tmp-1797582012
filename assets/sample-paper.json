@@ -1,0 +1,53 @@
+{
+  "paper_id": "sample-neet-6",
+  "source_label": "Sample paper",
+  "exam_config": "neet-2025/26",
+  "sitting_label": "Sample sitting · 6 questions",
+  "duration_min": 12,
+  "window_min": null,
+  "marks": { "correct": 4, "wrong": -1, "unattempted": 0 },
+  "questions": [
+    {
+      "stem_text": "The SI unit of force is the:",
+      "options": ["newton", "joule", "watt", "pascal"],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-04-laws-of-motion",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "A body moves 3 m east, then 4 m north. Its displacement magnitude is:",
+      "options": ["1 m", "5 m", "7 m", "12 m"],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-03-motion-in-a-plane",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "The number of significant figures in 0.00520 is:",
+      "options": ["2", "3", "4", "5"],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-01-units-and-measurements",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "The atomic number of an element equals the number of:",
+      "options": ["neutrons", "protons", "nucleons", "electrons plus neutrons"],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-02-structure-of-atom",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Which bond is formed by sharing one electron pair?",
+      "options": ["Ionic bond", "Single covalent bond", "Hydrogen bond", "Metallic bond"],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-04-chemical-bonding-and-molecular-structure",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Which of these is a defining feature of living organisms?",
+      "options": ["Crystallisation", "Growth and reproduction", "Magnetism", "Oxidation only"],
+      "correct_key": 1,
+      "syllabus_item_id": "bio-01-the-living-world",
+      "dropped_or_multi_correct": false
+    }
+  ]
+}

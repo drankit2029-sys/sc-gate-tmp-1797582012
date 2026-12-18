@@ -1,0 +1,33 @@
+{
+  "id": "tpl_bio_cross_genotypes",
+  "exam": "NEET",
+  "examMask": 4,
+  "subject": "BOTANY",
+  "chapterId": "bio-23-principles-of-inheritance-and-variation",
+  "topicId": "genetics",
+  "type": "NUM_INT",
+  "params": {
+    "n": {
+      "values": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "constraints": [
+    "n > 0"
+  ],
+  "stem": "Two individuals are heterozygous at each of {{n}} independently assorting loci. How many different genotypes appear in the offspring?",
+  "answer": "3 ^ n",
+  "difficulty": "min(4, 1 + n)",
+  "solution": [
+    "Each locus independently gives 3 genotypes (AA, Aa, aa).",
+    "Total: 3^{{n}} = {{answer}} genotypes."
+  ],
+  "tags": [
+    "multi-step",
+    "genetics"
+  ]
+}

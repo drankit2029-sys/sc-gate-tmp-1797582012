@@ -1,0 +1,939 @@
+{
+  "pack_id": "seed_v1",
+  "version": 1,
+  "source": "Original practice set aligned to NTA/NCERT syllabus (seed).",
+  "questions": [
+    {
+      "id": "phy_p11_02_d1_mcq_001",
+      "exam": "JEE_MAIN",
+      "examMask": 7,
+      "subject": "PHYSICS",
+      "chapterId": "phy-04-laws-of-motion",
+      "topicId": "kinematics",
+      "type": "MCQ_SINGLE",
+      "difficulty": 1,
+      "stemJson": {
+        "text": "A body moves with constant velocity. What is the net force acting on it?"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "Zero"
+        },
+        {
+          "key": "B",
+          "text": "Equal to its weight"
+        },
+        {
+          "key": "C",
+          "text": "Equal to mass \u00d7 acceleration"
+        },
+        {
+          "key": "D",
+          "text": "Equal to its momentum"
+        }
+      ],
+      "answerJson": {
+        "correct": "A"
+      },
+      "solutionJson": {
+        "steps": [
+          "By Newton's first law, constant velocity means zero acceleration.",
+          "Net force F = ma = 0."
+        ]
+      },
+      "explanation": "Constant velocity implies zero net force.",
+      "tagsJson": [
+        "conceptual",
+        "recall"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "phy_p11_02_d2_mcq_002",
+      "exam": "JEE_MAIN",
+      "examMask": 7,
+      "subject": "PHYSICS",
+      "chapterId": "phy-02-motion-in-a-straight-line",
+      "topicId": "kinematics",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "stemJson": {
+        "text": "A car accelerates uniformly from rest at 2 m/s^2 for 5 s. The distance covered is:"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "10 m"
+        },
+        {
+          "key": "B",
+          "text": "25 m"
+        },
+        {
+          "key": "C",
+          "text": "50 m"
+        },
+        {
+          "key": "D",
+          "text": "5 m"
+        }
+      ],
+      "answerJson": {
+        "correct": "B"
+      },
+      "solutionJson": {
+        "steps": [
+          "Use s = ut + (1/2)at^2.",
+          "u=0, a=2, t=5 => s = 0 + 0.5*2*25 = 25 m."
+        ]
+      },
+      "explanation": "Uniform acceleration from rest: s = (1/2)at^2.",
+      "tagsJson": [
+        "numerical",
+        "application"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "phy_p11_03_d3_mcq_003",
+      "exam": "JEE_MAIN",
+      "examMask": 3,
+      "subject": "PHYSICS",
+      "chapterId": "phy-04-laws-of-motion",
+      "topicId": "laws-of-motion",
+      "type": "MCQ_SINGLE",
+      "difficulty": 3,
+      "stemJson": {
+        "text": "A 2 kg block is pulled on a horizontal surface with coefficient of kinetic friction 0.2. Take g=10 m/s^2. The friction force is:"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "2 N"
+        },
+        {
+          "key": "B",
+          "text": "4 N"
+        },
+        {
+          "key": "C",
+          "text": "10 N"
+        },
+        {
+          "key": "D",
+          "text": "20 N"
+        }
+      ],
+      "answerJson": {
+        "correct": "B"
+      },
+      "solutionJson": {
+        "steps": [
+          "Normal force N = mg = 2*10 = 20 N.",
+          "Kinetic friction f_k = \u03bc_k*N = 0.2*20 = 4 N."
+        ]
+      },
+      "explanation": "Friction = \u03bcN on a horizontal surface.",
+      "tagsJson": [
+        "numerical",
+        "application"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "phy_p11_04_d4_num_004",
+      "exam": "JEE_ADV",
+      "examMask": 2,
+      "subject": "PHYSICS",
+      "chapterId": "phy-05-work-energy-and-power",
+      "topicId": "work-energy",
+      "type": "NUM_INT",
+      "difficulty": 4,
+      "stemJson": {
+        "text": "A 1 kg block slides down a smooth incline from height 5 m. Take g=10 m/s^2. Its speed (in m/s) at the bottom is:"
+      },
+      "optionsJson": null,
+      "answerJson": {
+        "value": 10,
+        "tolerance": 0
+      },
+      "solutionJson": {
+        "steps": [
+          "Energy conservation: mgh = (1/2)mv^2.",
+          "v = sqrt(2gh) = sqrt(2*10*5) = sqrt(100) = 10 m/s."
+        ]
+      },
+      "explanation": "Loss in potential energy equals gain in kinetic energy.",
+      "tagsJson": [
+        "numerical",
+        "multi-step"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "phy_p12_01_d3_mcq_005",
+      "exam": "NEET",
+      "examMask": 4,
+      "subject": "PHYSICS",
+      "chapterId": "phy-15-electric-charges-and-fields",
+      "topicId": "electrostatics",
+      "type": "MCQ_SINGLE",
+      "difficulty": 3,
+      "stemJson": {
+        "text": "Two point charges +q and +q are placed a distance r apart. The force between them is repulsive and proportional to:"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "r"
+        },
+        {
+          "key": "B",
+          "text": "1/r"
+        },
+        {
+          "key": "C",
+          "text": "1/r^2"
+        },
+        {
+          "key": "D",
+          "text": "r^2"
+        }
+      ],
+      "answerJson": {
+        "correct": "C"
+      },
+      "solutionJson": {
+        "steps": [
+          "Coulomb's law: F = k*q1*q2/r^2.",
+          "Force varies inversely as square of distance."
+        ]
+      },
+      "explanation": "Inverse-square law.",
+      "tagsJson": [
+        "conceptual"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "phy_p12_06_d5_mcq_006",
+      "exam": "JEE_ADV",
+      "examMask": 2,
+      "subject": "PHYSICS",
+      "chapterId": "phy-25-dual-nature-of-radiation-and-matter",
+      "topicId": "modern-physics",
+      "type": "MCQ_SINGLE",
+      "difficulty": 5,
+      "stemJson": {
+        "text": "In a photoelectric experiment, increasing the intensity of light of fixed frequency above threshold will:"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "Increase maximum kinetic energy of photoelectrons"
+        },
+        {
+          "key": "B",
+          "text": "Increase number of emitted photoelectrons"
+        },
+        {
+          "key": "C",
+          "text": "Decrease work function"
+        },
+        {
+          "key": "D",
+          "text": "Increase threshold frequency"
+        }
+      ],
+      "answerJson": {
+        "correct": "B"
+      },
+      "solutionJson": {
+        "steps": [
+          "Kmax = hf - phi depends on frequency, not intensity.",
+          "Higher intensity means more photons per second, so more electrons emitted."
+        ]
+      },
+      "explanation": "Intensity affects count, frequency affects energy.",
+      "tagsJson": [
+        "conceptual",
+        "trap"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "chem_c11_p01_d1_mcq_001",
+      "exam": "NEET",
+      "examMask": 5,
+      "subject": "CHEMISTRY",
+      "chapterId": "chem-01-some-basic-concepts-of-chemistry",
+      "topicId": "mole-concept",
+      "type": "MCQ_SINGLE",
+      "difficulty": 1,
+      "stemJson": {
+        "text": "Avogadro number is approximately:"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "6.022 \u00d7 10^23"
+        },
+        {
+          "key": "B",
+          "text": "6.022 \u00d7 10^20"
+        },
+        {
+          "key": "C",
+          "text": "3.14 \u00d7 10^23"
+        },
+        {
+          "key": "D",
+          "text": "9.8 \u00d7 10^23"
+        }
+      ],
+      "answerJson": {
+        "correct": "A"
+      },
+      "solutionJson": {
+        "steps": [
+          "Avogadro constant NA = 6.022 \u00d7 10^23 mol^-1."
+        ]
+      },
+      "explanation": "Definition of mole.",
+      "tagsJson": [
+        "recall"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "chem_c11_p05_d2_mcq_002",
+      "exam": "JEE_MAIN",
+      "examMask": 7,
+      "subject": "CHEMISTRY",
+      "chapterId": "chem-06-equilibrium",
+      "topicId": "equilibrium",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "stemJson": {
+        "text": "For a reaction at equilibrium, which statement is true?"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "Forward and reverse rates are equal"
+        },
+        {
+          "key": "B",
+          "text": "Concentrations of reactants and products are equal"
+        },
+        {
+          "key": "C",
+          "text": "Reaction has stopped"
+        },
+        {
+          "key": "D",
+          "text": "Only forward reaction occurs"
+        }
+      ],
+      "answerJson": {
+        "correct": "A"
+      },
+      "solutionJson": {
+        "steps": [
+          "Dynamic equilibrium means forward rate = reverse rate.",
+          "Concentrations remain constant but are not necessarily equal."
+        ]
+      },
+      "explanation": "Equilibrium is dynamic.",
+      "tagsJson": [
+        "conceptual"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "chem_c12_o05_d3_mcq_003",
+      "exam": "NEET",
+      "examMask": 5,
+      "subject": "CHEMISTRY",
+      "chapterId": "chem-17-aldehydes-ketones-and-carboxylic-acids",
+      "topicId": "aldehydes-ketones",
+      "type": "MCQ_SINGLE",
+      "difficulty": 3,
+      "stemJson": {
+        "text": "Which reagent gives a silver mirror test with an aldehyde?"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "Tollen's reagent"
+        },
+        {
+          "key": "B",
+          "text": "Fehling's solution only for ketones"
+        },
+        {
+          "key": "C",
+          "text": "Benedict's reagent only for ketones"
+        },
+        {
+          "key": "D",
+          "text": "Grignard reagent"
+        }
+      ],
+      "answerJson": {
+        "correct": "A"
+      },
+      "solutionJson": {
+        "steps": [
+          "Tollen's reagent [Ag(NH3)2]+ oxidizes aldehydes to acids and is reduced to metallic silver (silver mirror)."
+        ]
+      },
+      "explanation": "Aldehyde identification test.",
+      "tagsJson": [
+        "recall",
+        "application"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "chem_c12_p04_d4_num_004",
+      "exam": "JEE_MAIN",
+      "examMask": 3,
+      "subject": "CHEMISTRY",
+      "chapterId": "chem-12-chemical-kinetics",
+      "topicId": "chemical-kinetics",
+      "type": "NUM_INT",
+      "difficulty": 4,
+      "stemJson": {
+        "text": "For a first-order reaction, if the half-life is 10 minutes, how many minutes will it take for 75% completion? (Answer as integer)"
+      },
+      "optionsJson": null,
+      "answerJson": {
+        "value": 20,
+        "tolerance": 0
+      },
+      "solutionJson": {
+        "steps": [
+          "75% completion means 25% remains = (1/2)^2 of original.",
+          "That takes 2 half-lives = 2*10 = 20 minutes."
+        ]
+      },
+      "explanation": "Each half-life halves the remaining amount.",
+      "tagsJson": [
+        "numerical",
+        "multi-step"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "math_m11_03_d1_mcq_001",
+      "exam": "JEE_MAIN",
+      "examMask": 3,
+      "subject": "MATHEMATICS",
+      "chapterId": "math-04-complex-numbers-and-quadratic-equations",
+      "topicId": "quadratic",
+      "type": "MCQ_SINGLE",
+      "difficulty": 1,
+      "stemJson": {
+        "text": "The roots of x^2 - 5x + 6 = 0 are:"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "2 and 3"
+        },
+        {
+          "key": "B",
+          "text": "-2 and -3"
+        },
+        {
+          "key": "C",
+          "text": "1 and 6"
+        },
+        {
+          "key": "D",
+          "text": "-1 and -6"
+        }
+      ],
+      "answerJson": {
+        "correct": "A"
+      },
+      "solutionJson": {
+        "steps": [
+          "Factor: x^2 - 5x + 6 = (x-2)(x-3)=0.",
+          "Roots are 2 and 3."
+        ]
+      },
+      "explanation": "Factorization.",
+      "tagsJson": [
+        "recall",
+        "calculation"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "math_m11_05_d2_mcq_002",
+      "exam": "JEE_MAIN",
+      "examMask": 3,
+      "subject": "MATHEMATICS",
+      "chapterId": "math-06-permutations-and-combinations",
+      "topicId": "binomial-theorem",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "stemJson": {
+        "text": "The value of C(5,2) is:"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "10"
+        },
+        {
+          "key": "B",
+          "text": "20"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "60"
+        }
+      ],
+      "answerJson": {
+        "correct": "A"
+      },
+      "solutionJson": {
+        "steps": [
+          "C(5,2)=5!/(2!3!)=(5*4)/(2*1)=10."
+        ]
+      },
+      "explanation": "Combination formula.",
+      "tagsJson": [
+        "calculation"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "math_m12_04_d3_num_003",
+      "exam": "JEE_MAIN",
+      "examMask": 3,
+      "subject": "MATHEMATICS",
+      "chapterId": "math-21-integrals",
+      "topicId": "integrals",
+      "type": "NUM_INT",
+      "difficulty": 3,
+      "stemJson": {
+        "text": "Evaluate \u222b_0^2 (3x^2) dx. (Answer as integer)"
+      },
+      "optionsJson": null,
+      "answerJson": {
+        "value": 8,
+        "tolerance": 0
+      },
+      "solutionJson": {
+        "steps": [
+          "Antiderivative of 3x^2 is x^3.",
+          "\u222b_0^2 3x^2 dx = [x^3]_0^2 = 8 - 0 = 8."
+        ]
+      },
+      "explanation": "Definite integral.",
+      "tagsJson": [
+        "calculation",
+        "application"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "math_m12_09_d4_mcq_004",
+      "exam": "JEE_ADV",
+      "examMask": 2,
+      "subject": "MATHEMATICS",
+      "chapterId": "math-27-probability",
+      "topicId": "probability",
+      "type": "MCQ_SINGLE",
+      "difficulty": 4,
+      "stemJson": {
+        "text": "A fair die is rolled twice. The probability that the sum is 7 is:"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "1/6"
+        },
+        {
+          "key": "B",
+          "text": "1/12"
+        },
+        {
+          "key": "C",
+          "text": "1/9"
+        },
+        {
+          "key": "D",
+          "text": "5/36"
+        }
+      ],
+      "answerJson": {
+        "correct": "A"
+      },
+      "solutionJson": {
+        "steps": [
+          "Total outcomes = 36.",
+          "Favorable pairs summing to 7: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) = 6.",
+          "Probability = 6/36 = 1/6."
+        ]
+      },
+      "explanation": "Count favorable ordered pairs.",
+      "tagsJson": [
+        "multi-step",
+        "application"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "math_m11_02_d5_num_005",
+      "exam": "JEE_ADV",
+      "examMask": 2,
+      "subject": "MATHEMATICS",
+      "chapterId": "math-03-trigonometric-functions",
+      "topicId": "trigonometry",
+      "type": "NUM_INT",
+      "difficulty": 5,
+      "stemJson": {
+        "text": "The number of solutions of sin(x)=1/2 in the interval [0, 2\u03c0] is:"
+      },
+      "optionsJson": null,
+      "answerJson": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "solutionJson": {
+        "steps": [
+          "sin(x)=1/2 at x=\u03c0/6 and x=5\u03c0/6 in [0,2\u03c0].",
+          "Count = 2."
+        ]
+      },
+      "explanation": "Sine takes value 1/2 twice in one period.",
+      "tagsJson": [
+        "conceptual",
+        "multi-step"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "bio_b11_03_d1_mcq_001",
+      "exam": "NEET",
+      "examMask": 4,
+      "subject": "BOTANY",
+      "chapterId": "bio-08-cell-the-unit-of-life",
+      "topicId": "cell-structure",
+      "type": "MCQ_SINGLE",
+      "difficulty": 1,
+      "stemJson": {
+        "text": "The powerhouse of the cell is:"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "Mitochondrion"
+        },
+        {
+          "key": "B",
+          "text": "Ribosome"
+        },
+        {
+          "key": "C",
+          "text": "Nucleus"
+        },
+        {
+          "key": "D",
+          "text": "Golgi apparatus"
+        }
+      ],
+      "answerJson": {
+        "correct": "A"
+      },
+      "solutionJson": {
+        "steps": [
+          "Mitochondria produce ATP via oxidative phosphorylation."
+        ]
+      },
+      "explanation": "Basic cell organelle function.",
+      "tagsJson": [
+        "recall"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "bio_z11_03_d2_mcq_002",
+      "exam": "NEET",
+      "examMask": 4,
+      "subject": "ZOOLOGY",
+      "chapterId": "bio-15-body-fluids-and-circulation",
+      "topicId": "human-physiology",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "stemJson": {
+        "text": "Which blood cells are primarily responsible for oxygen transport?"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "Red blood cells"
+        },
+        {
+          "key": "B",
+          "text": "White blood cells"
+        },
+        {
+          "key": "C",
+          "text": "Platelets"
+        },
+        {
+          "key": "D",
+          "text": "Plasma cells"
+        }
+      ],
+      "answerJson": {
+        "correct": "A"
+      },
+      "solutionJson": {
+        "steps": [
+          "RBCs contain hemoglobin which binds and transports oxygen."
+        ]
+      },
+      "explanation": "Hemoglobin in RBCs carries O2.",
+      "tagsJson": [
+        "recall",
+        "conceptual"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "bio_b11_04_d3_mcq_003",
+      "exam": "NEET",
+      "examMask": 4,
+      "subject": "BOTANY",
+      "chapterId": "bio-11-photosynthesis-in-higher-plants",
+      "topicId": "photosynthesis",
+      "type": "MCQ_SINGLE",
+      "difficulty": 3,
+      "stemJson": {
+        "text": "The oxygen released during photosynthesis comes from:"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "Water"
+        },
+        {
+          "key": "B",
+          "text": "Carbon dioxide"
+        },
+        {
+          "key": "C",
+          "text": "Glucose"
+        },
+        {
+          "key": "D",
+          "text": "Chlorophyll"
+        }
+      ],
+      "answerJson": {
+        "correct": "A"
+      },
+      "solutionJson": {
+        "steps": [
+          "Photolysis of water in light reactions releases O2.",
+          "CO2 provides carbon for glucose."
+        ]
+      },
+      "explanation": "Water splitting is the source of O2.",
+      "tagsJson": [
+        "conceptual",
+        "trap"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "bio_z12_02_d4_mcq_004",
+      "exam": "NEET",
+      "examMask": 4,
+      "subject": "ZOOLOGY",
+      "chapterId": "bio-23-principles-of-inheritance-and-variation",
+      "topicId": "genetics",
+      "type": "MCQ_SINGLE",
+      "difficulty": 4,
+      "stemJson": {
+        "text": "In a monohybrid cross between two heterozygotes (Aa \u00d7 Aa), the genotypic ratio is:"
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "1 AA : 2 Aa : 1 aa"
+        },
+        {
+          "key": "B",
+          "text": "3 : 1"
+        },
+        {
+          "key": "C",
+          "text": "1 : 1"
+        },
+        {
+          "key": "D",
+          "text": "9 : 3 : 3 : 1"
+        }
+      ],
+      "answerJson": {
+        "correct": "A"
+      },
+      "solutionJson": {
+        "steps": [
+          "Punnett square gives AA, Aa, Aa, aa.",
+          "Genotypic ratio = 1:2:1; phenotypic ratio would be 3:1."
+        ]
+      },
+      "explanation": "Distinguish genotype vs phenotype ratio.",
+      "tagsJson": [
+        "multi-step",
+        "trap"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "math_p11_trig_d2_mcq_020",
+      "exam": "JEE_MAIN",
+      "examMask": 3,
+      "subject": "MATHEMATICS",
+      "chapterId": "math-03-trigonometric-functions",
+      "topicId": "trigonometry",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "stemJson": {
+        "text": "In the right triangle shown, the opposite side is 3 and the adjacent side is 4. What is sin theta?",
+        "image": "assets/question_bank/diagrams/right_triangle.png",
+        "caption": "A right triangle with angle theta at the base.",
+        "alt": "Right triangle: opposite side 3, adjacent side 4, hypotenuse unlabeled, angle theta between the hypotenuse and the adjacent side."
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "3/5"
+        },
+        {
+          "key": "B",
+          "text": "3/4"
+        },
+        {
+          "key": "C",
+          "text": "4/5"
+        },
+        {
+          "key": "D",
+          "text": "5/3"
+        }
+      ],
+      "answerJson": {
+        "correct": "A"
+      },
+      "solutionJson": {
+        "steps": [
+          "Hypotenuse = sqrt(3^2 + 4^2) = 5.",
+          "sin theta = opposite / hypotenuse = 3/5."
+        ]
+      },
+      "explanation": "sin theta is opposite over hypotenuse, not opposite over adjacent (that is tan).",
+      "tagsJson": [
+        "diagram",
+        "trap"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "bio_b12_gen_d4_mcq_020",
+      "exam": "NEET",
+      "examMask": 4,
+      "subject": "BOTANY",
+      "chapterId": "bio-23-principles-of-inheritance-and-variation",
+      "topicId": "genetics",
+      "type": "MCQ_SINGLE",
+      "difficulty": 3,
+      "stemJson": {
+        "text": "In the Punnett square shown for the cross Aa x Aa, what fraction of the offspring are expected to show the dominant phenotype?",
+        "image": "assets/question_bank/diagrams/punnett_aa.png",
+        "caption": "Punnett square: A and a across the top and down the side, with offspring cells AA, Aa, Aa, aa.",
+        "alt": "A two by two Punnett square with parents Aa and Aa; the four offspring cells read AA, Aa, Aa, aa."
+      },
+      "optionsJson": [
+        {
+          "key": "A",
+          "text": "1/4"
+        },
+        {
+          "key": "B",
+          "text": "1/2"
+        },
+        {
+          "key": "C",
+          "text": "3/4"
+        },
+        {
+          "key": "D",
+          "text": "1"
+        }
+      ],
+      "answerJson": {
+        "correct": "C"
+      },
+      "solutionJson": {
+        "steps": [
+          "Genotypes are 1 AA : 2 Aa : 1 aa.",
+          "AA and Aa show the dominant phenotype: 3 of 4."
+        ]
+      },
+      "explanation": "The 3:1 phenotypic ratio comes from 1 AA + 2 Aa versus 1 aa.",
+      "tagsJson": [
+        "diagram",
+        "multi-step"
+      ],
+      "source": "original"
+    },
+    {
+      "id": "phy_p12_17_d3_num_020",
+      "exam": "JEE_MAIN",
+      "examMask": 3,
+      "subject": "PHYSICS",
+      "chapterId": "phy-17-current-electricity",
+      "topicId": "circuits",
+      "type": "NUM_INT",
+      "difficulty": 3,
+      "stemJson": {
+        "text": "In the series circuit shown, the battery is 20 V, R1 = 4 ohm and R2 = 6 ohm. The current in the circuit is, in amperes:",
+        "image": "assets/question_bank/diagrams/series_circuit.png",
+        "caption": "A battery V in series with resistors R1 and R2 in a single loop.",
+        "alt": "Single-loop circuit: a battery labeled V on the left, resistor R1 on the top branch and resistor R2 on the bottom branch."
+      },
+      "optionsJson": null,
+      "answerJson": {
+        "value": 2,
+        "tolerance": 0
+      },
+      "solutionJson": {
+        "steps": [
+          "Series resistance: R = 4 + 6 = 10 ohm.",
+          "I = V / R = 20 / 10 = 2 A."
+        ]
+      },
+      "explanation": "In series the resistances add; the same current flows through both.",
+      "tagsJson": [
+        "diagram",
+        "numerical"
+      ],
+      "source": "original"
+    }
+  ]
+}

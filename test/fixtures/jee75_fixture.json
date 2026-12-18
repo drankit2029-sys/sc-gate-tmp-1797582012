@@ -1,0 +1,839 @@
+{
+  "paper_id": "fixture-jee-75",
+  "source_label": "Fixture JEE Main Mock",
+  "exam_config": "jee-main",
+  "sitting_label": "Fixture Sitting 1",
+  "duration_min": 180,
+  "questions": [
+    {
+      "stem_text": "Fixture Q1: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-01-units-and-measurements",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q2: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-02-motion-in-a-straight-line",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q3: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-03-motion-in-a-plane",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q4: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-04-laws-of-motion",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q5: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-05-work-energy-and-power",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q6: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-06-system-of-particles-and-rotational-motion",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q7: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-07-gravitation",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q8: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-08-mechanical-properties-of-solids",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q9: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-09-mechanical-properties-of-fluids",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q10: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-10-thermal-properties-of-matter",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q11: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-11-thermodynamics",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q12: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-12-kinetic-theory",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q13: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-13-oscillations",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q14: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-14-waves",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q15: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-15-electric-charges-and-fields",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q16: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-16-electrostatic-potential-and-capacitance",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q17: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-17-current-electricity",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q18: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-18-moving-charges-and-magnetism",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q19: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-19-magnetism-and-matter",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q20: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-20-electromagnetic-induction",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q21: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-21-alternating-current",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q22: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-22-electromagnetic-waves",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q23: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-23-ray-optics-and-optical-instruments",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q24: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-24-wave-optics",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q25: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "phy-25-dual-nature-of-radiation-and-matter",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q26: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "phy-26-atoms",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q27: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "phy-27-nuclei",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q28: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "phy-28-semiconductor-electronics-materials-devices-and-simple-circuits",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q29: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-01-some-basic-concepts-of-chemistry",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q30: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-02-structure-of-atom",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q31: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "chem-03-classification-of-elements-and-periodicity-in-properties",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q32: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "chem-04-chemical-bonding-and-molecular-structure",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q33: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-05-chemical-thermodynamics",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q34: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-06-equilibrium",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q35: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "chem-07-redox-reactions",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q36: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "chem-08-organic-chemistry-some-basic-principles-and-techniques",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q37: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-09-hydrocarbons",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q38: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-10-solutions",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q39: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "chem-11-electrochemistry",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q40: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "chem-12-chemical-kinetics",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q41: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-13-d-and-f-block-elements",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q42: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-14-coordination-compounds",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q43: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "chem-15-haloalkanes-and-haloarenes",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q44: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "chem-16-alcohols-phenols-and-ethers",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q45: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "chem-17-aldehydes-ketones-and-carboxylic-acids",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q46: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "chem-18-amines",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q47: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "chem-19-biomolecules",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q48: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "math-01-sets",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q49: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "math-02-relations-and-functions",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q50: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "math-03-trigonometric-functions",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q51: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "math-04-complex-numbers-and-quadratic-equations",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q52: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "math-05-linear-inequalities",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q53: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "math-06-permutations-and-combinations",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q54: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "math-07-binomial-theorem",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q55: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "math-08-sequence-and-series",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q56: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "math-09-straight-lines",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q57: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 0,
+      "syllabus_item_id": "math-10-conic-sections",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q58: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 1,
+      "syllabus_item_id": "math-11-introduction-to-three-dimensional-geometry",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q59: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 2,
+      "syllabus_item_id": "math-12-limits-and-derivatives",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q60: Which of the following options is correct?",
+      "options": [
+        "Option A",
+        "Option B",
+        "Option C",
+        "Option D"
+      ],
+      "correct_key": 3,
+      "syllabus_item_id": "math-13-statistics",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q61: Enter the numerical value.",
+      "options": null,
+      "correct_key": 0,
+      "syllabus_item_id": "math-14-probability",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q62: Enter the numerical value.",
+      "options": null,
+      "correct_key": 1,
+      "syllabus_item_id": "math-15-relations-and-functions",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q63: Enter the numerical value.",
+      "options": null,
+      "correct_key": 2,
+      "syllabus_item_id": "math-16-inverse-trigonometric-functions",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q64: Enter the numerical value.",
+      "options": null,
+      "correct_key": 3,
+      "syllabus_item_id": "math-17-matrices",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q65: Enter the numerical value.",
+      "options": null,
+      "correct_key": 4,
+      "syllabus_item_id": "math-18-determinants",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q66: Enter the numerical value.",
+      "options": null,
+      "correct_key": 5,
+      "syllabus_item_id": "math-19-continuity-and-differentiability",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q67: Enter the numerical value.",
+      "options": null,
+      "correct_key": 6,
+      "syllabus_item_id": "math-20-applications-of-derivatives",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q68: Enter the numerical value.",
+      "options": null,
+      "correct_key": 7,
+      "syllabus_item_id": "math-21-integrals",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q69: Enter the numerical value.",
+      "options": null,
+      "correct_key": 8,
+      "syllabus_item_id": "math-22-application-of-the-integrals",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q70: Enter the numerical value.",
+      "options": null,
+      "correct_key": 9,
+      "syllabus_item_id": "math-23-differential-equations",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q71: Enter the numerical value.",
+      "options": null,
+      "correct_key": 0,
+      "syllabus_item_id": "math-24-vectors",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q72: Enter the numerical value.",
+      "options": null,
+      "correct_key": 1,
+      "syllabus_item_id": "math-25-three-dimensional-geometry",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q73: Enter the numerical value.",
+      "options": null,
+      "correct_key": 2,
+      "syllabus_item_id": "math-26-linear-programming",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q74: Enter the numerical value.",
+      "options": null,
+      "correct_key": 3,
+      "syllabus_item_id": "math-27-probability",
+      "dropped_or_multi_correct": false
+    },
+    {
+      "stem_text": "Fixture Q75: Enter the numerical value.",
+      "options": null,
+      "correct_key": 4,
+      "syllabus_item_id": "phy-01-units-and-measurements",
+      "dropped_or_multi_correct": false
+    }
+  ],
+  "marks": {
+    "correct": 4,
+    "wrong": -1,
+    "unattempted": 0
+  }
+}

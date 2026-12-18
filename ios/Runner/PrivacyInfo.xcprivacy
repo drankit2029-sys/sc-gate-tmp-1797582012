@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSPrivacyTracking</key>
+	<false/>
+	<key>NSPrivacyTrackingDomains</key>
+	<array/>
+	<key>NSPrivacyCollectedDataTypes</key>
+	<array>
+		<!--
+			Empty on purpose, verified against the current tree: AdMob and
+			StoreKit are linked on iOS (ios/Runner/GeneratedPluginRegistrant.m
+			registers FLTGoogleMobileAdsPlugin and InAppPurchasePlugin), but
+			the app never initialises either SDK there. FLTGoogleMobileAdsPlugin
+			only starts GADMobileAds from the Dart `MobileAds#initialize` call,
+			and lib/feature/monetization/ad_banner.dart returns before that on
+			non-Android platforms; billing is gated off iOS the same way. The
+			linked SDKs therefore collect nothing in this app, and iOS has no
+			ads, so declaring ad or purchase data types here would contradict
+			docs/privacy-policy.md ("There is no ad monetization on iOS").
+			The Google Mobile Ads SDK ships its own privacy manifest inside its
+			xcframework for any declarations it owns. Re-check this list if iOS
+			monetization is ever enabled.
+		-->
+	</array>
+	<!--
+		Required-reason APIs used by the app, Flutter and drift/sqlite3.
+		Static cross-check of the dependency sources (2026-12-16): our own
+		code calls File.stat in the capture sweep, and file_picker_darwin,
+		permission_handler_apple, flutter_local_notifications and
+		image_picker_ios use file timestamps or UserDefaults - FileTimestamp
+		(C617.1: timestamp metadata inside the app container) and UserDefaults
+		(CA92.1) are therefore real. DiskSpace and SystemBootTime were not
+		found in any plugin source; they are kept because the prebuilt Flutter
+		engine is the likely consumer. The final word is Xcode's Privacy
+		Report (Product > Archive > Generate Privacy Report) on the shipped
+		archive; remove any entry that report does not list.
+	-->
+	<key>NSPrivacyAccessedAPITypes</key>
+	<array>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryFileTimestamp</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>C617.1</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>CA92.1</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryDiskSpace</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>E174.1</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategorySystemBootTime</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>35F9.1</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

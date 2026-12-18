@@ -1,0 +1,35 @@
+{
+    "name": "Study Companion",
+    "short_name": "Study Companion",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#CEC9D9",
+    "theme_color": "#CEC9D9",
+    "description": "Offline-first NEET/JEE study companion: flashcards, mistake vault, syllabus tracker and OMR practice.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

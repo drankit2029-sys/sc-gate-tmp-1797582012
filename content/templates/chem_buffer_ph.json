@@ -1,0 +1,46 @@
+{
+  "id": "tpl_chem_buffer_ph",
+  "exam": "JEE_MAIN",
+  "examMask": 1,
+  "subject": "CHEMISTRY",
+  "chapterId": "chem-06-equilibrium",
+  "topicId": "ionic-equilibrium",
+  "type": "NUM_DECIMAL",
+  "tolerance": 0.1,
+  "params": {
+    "acid": {
+      "values": [
+        0.1,
+        0.2
+      ]
+    },
+    "salt": {
+      "values": [
+        0.1,
+        0.4
+      ]
+    },
+    "pka": {
+      "values": [
+        4.2,
+        4.7
+      ]
+    }
+  },
+  "constraints": [
+    "acid > 0",
+    "salt > 0"
+  ],
+  "stem": "A buffer solution contains {{acid}} M of a weak acid HA (pKa = {{pka}}) and {{salt}} M of its sodium salt. Find the pH, rounded to one decimal place.",
+  "answer": "round((pka + log(salt / acid)) * 10) / 10",
+  "difficulty": "3 + (salt > acid)",
+  "solution": [
+    "Henderson-Hasselbalch: pH = pKa + log([salt]/[acid]).",
+    "pH = {{pka}} + log({{salt}}/{{acid}}) = {{answer}}."
+  ],
+  "tags": [
+    "multi-step",
+    "equilibrium",
+    "calculation"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "tpl_math_subsets_count",
+  "exam": "JEE_MAIN",
+  "examMask": 3,
+  "subject": "MATHEMATICS",
+  "chapterId": "math-01-sets",
+  "topicId": "sets",
+  "type": "MCQ_SINGLE",
+  "params": {
+    "n": {
+      "min": 2,
+      "max": 9,
+      "step": 1
+    }
+  },
+  "stem": "How many subsets does a set with {{n}} elements have?",
+  "answer": "2 ^ n",
+  "optionsCorrect": "2 ^ n",
+  "distractors": [
+    "n ^ 2",
+    "2 * n",
+    "2 ^ (n - 1)"
+  ],
+  "difficulty": "1 + floor(n / 4)",
+  "solution": [
+    "Each element is either in or out of a subset: 2 choices per element.",
+    "For {{n}} elements: 2^{{n}} = {{2 ^ n}} subsets."
+  ],
+  "tags": [
+    "sets",
+    "counting"
+  ]
+}
